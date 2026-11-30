@@ -6,31 +6,28 @@ InfoHub should feel calm and useful within seconds. **Empty space is part of the
 
 - **Product:** Help MSP colleagues choose an AI model and thinking setting for their current work.
 - **Character:** Calm, precise, approachable.
-- **World:** A well-organized technical reference desk: porcelain surfaces, graphite text, and a vermilion marker for the useful choice.
+- **World:** An editorial model guide with ivory surfaces, deep teal, and a chartreuse accent. Optical glass illustrates the choices a visitor makes.
 - **Moments:** The recommended model/settings combination and a readable cost-versus-quality plot.
 - **Signature:** A consistent “Start here → Step up when…” explanation showing the smallest sufficient choice.
 
 ## Color and type
 
-Use two primary colors plus one contrasting accent:
-
 | Role | Color | Use |
 | --- | --- | --- |
-| Porcelain | #F7F7F5 | Main background and quiet space |
-| Graphite | #202124 | Main text, wordmark, and strong structure |
-| Vermilion | #D93920 | Primary action, selected choice, and selected chart point |
+| Ivory | #F5F6EF | Page background |
+| Deep teal | #102824 | Hero, brand mark, and recommended model surface |
+| Forest | #215D49 | Links, focus rings, and controls on light surfaces |
+| Chartreuse | #D8F976 | Main hero action and focus rings on dark surfaces |
 
-Supporting neutrals are white surfaces, #595B60 secondary text, #6B6D72 metadata, and subtle neutral dividers. These are tonal support, not competing brand colors. Verify actual foreground/background combinations before shipping; use white text on vermilion only if the measured contrast passes.
+Use the shared CSS tokens for secondary text, dividers, and notices. Keep chart colors consistent by provider and pair them with labels.
 
-Avoid making the accent resemble an error state: recommendations have explicit text and selection styling; errors include an icon and a specific message. Do not use color alone for any meaning.
-
-Use the platform system font stack with a sans-serif fallback. Body text starts at 16 px with a comfortable line height; metadata can be 13–14 px. Use mainly weights 400 and 500, with 600 sparingly. Tabular numerals help price and benchmark alignment. Sentence case throughout.
+Use the platform system font stack with a sans-serif fallback. Georgia italic is reserved for the hero’s emphasis. Body text starts at 16 px with a comfortable line height; metadata can be 13–14 px. Use mainly weights 400 and 500, with 600 sparingly. Tabular numerals help price and benchmark alignment. Sentence case throughout.
 
 ## Whitespace and density
 
-- Keep the homepage's task area to roughly 760 px and its broader content to about 1200 px. Comparison pages may use more width for readable charts and tables.
+- Use the wide homepage artwork to introduce the guide. Keep the picker and editorial content within the same reading width as the working pages.
 - Desktop page gutters: 48–64 px where space permits. Mobile gutters: 20–24 px.
-- Between major sections: 64–80 px on desktop; 40–48 px on mobile.
+- Use generous spacing between homepage sections and closer spacing between controls that belong together.
 - Within result cards: 24–32 px padding; between separate thoughts: 12–16 px.
 - Keep explanation lines around 55–70 characters. Do not stretch short text across a wide display.
 - Prefer fewer visible items over smaller text. Show three news items on the homepage; the News page carries the rest.
@@ -41,26 +38,9 @@ Use a 4 px spacing scale expressed in relative units where it supports text resi
 
 ## Homepage composition
 
-~~~text
-InfoHub                         Tasks    Compare    News
+Lead with a short introduction and visual. The primary action scrolls to the Model picker, where visitors can describe work, try an example, or pick a category. Move focus to the recommendation heading after submission and keep refinement next to the results. The next section links to the catalog, personalities, and comparisons. End with the three latest news items.
 
-
-              Choose the right model for the job
-           Practical choices for the work in front of you
-
-           [ What do you need to get done?        Find ]
-
-             Coding   Debugging   Networking
-             Cybersecurity   Research   Writing
-
-
-Latest for your work                            All news
-Title and short relevance note                        Date
-Title and short relevance note                        Date
-Title and short relevance note                        Date
-~~~
-
-This is a short functional hero, not a marketing splash screen. The search is the first visual priority. The news list appears after a deliberate gap and stays secondary. No stock hero artwork is needed.
+Generate dedicated artwork for the opening and research sections. Serve the images locally as WebP and keep decorative images out of the accessible name of each section.
 
 ## Recommendation composition
 
@@ -90,7 +70,7 @@ Use the real model name and verified setting when data is available. Put longer 
 
 ## Navigation and interactions
 
-Use quiet top navigation for Tasks, Compare, and News; a task category bar lives within Tasks. A full sidebar is unnecessary for the initial number of destinations. On mobile, use a simple accessible menu.
+Use a floating, translucent navigation bar with a solid background fallback. Give all five working areas direct navigation links and use an accessible menu on narrow screens.
 
 Give input labels, selected states, empty results, loading states, and recoverable errors the same care as the ideal screen. Do not conceal essential content behind hover.
 
@@ -107,7 +87,7 @@ For charts, selected data gets the accent; the rest stays neutral. Use labels an
 3. Use [unslop](../.agents/skills/unslop/SKILL.md) to audit the working screens in this order: spacing, color, icons, copy, type, layout, details, visuals, motion.
 4. Validate the result visually and with real task content, long model names, missing prices, and narrow screens.
 
-The explicit product brief takes precedence over generalized skill examples: keep the generous whitespace, short functional hero, and compact top navigation. Restrained solid surfaces suit this tool better than glass across the whole interface. Keep the selected direction stable while applying small refinements.
+Use glass for navigation and solid surfaces for reading, comparisons, and forms.
 
 Upstream source versions and attribution are recorded in the repository's third-party notices. Optional skills referenced by upstream documents are not all installed; fetch and read a relevant one only when an implementation task needs it.
 
@@ -118,7 +98,7 @@ Use motion to clarify a change of context or acknowledge a control. Keep everyda
 
 ## Visual redesign — November 2026
 
-The home page uses a dark, split task composer with a real, labelled example recommendation. Results switch to a compact working layout, with an expandable refinement panel and setup actions next to the selected model. The selected recommendation uses a dark surface while the wider guide retains porcelain, graphite and vermilion.
+The guided homepage opens with original artwork, then embeds the production picker in a light panel. The standalone picker switches to a compact working layout when it shows results. Both surfaces use the same recommendation presentation, refinement panel, and setup actions.
 
 Model discovery uses a metric selector and expandable rows on narrow screens, preserving each available benchmark and a link to the full model profile. The comparison controls use an expandable model picker. Personality profiles expose provider jump links and a methodology disclosure. The first filtered news item receives a larger editorial heading.
 
