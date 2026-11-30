@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-11-27T06-03-34-403Z-a5a86be4",
-  "generatedAt": "2026-11-27T06:03:34.404Z",
+  "revision": "2026-11-30T06-05-47-815Z-144d347f",
+  "generatedAt": "2026-11-30T06:05:47.815Z",
   "models": [
     {
       "observations": [
@@ -2764,68 +2764,6 @@
       "reviewedAt": "2026-11-25"
     },
     {
-      "id": "gemini-4-hydrogen-high",
-      "name": "Gemini 4 Hydrogen",
-      "developer": "Google",
-      "provider": "Gemini API",
-      "modelId": "gemini-4-hydrogen",
-      "tier": "everyday",
-      "deployment": "hosted",
-      "availability": "available",
-      "setting": {
-        "label": "High",
-        "parameters": {
-          "generation_config.thinking_level": "high"
-        },
-        "note": "Google Interactions API thinking level. Task fit is editorial; actual token use and availability vary."
-      },
-      "description": "Google Gemini 4 Hydrogen for multimodal input and text output. Review output and data-handling requirements before use.",
-      "toolUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-hydrogen",
-      "price": {
-        "input": 1.5,
-        "output": 7.5,
-        "cachedInput": 0.075,
-        "currency": "USD",
-        "verifiedAt": "2026-11-27",
-        "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen",
-        "note": "Standard paid Gemini API USD per million text tokens; output includes thinking tokens. Grounding and other charges excluded. Free tier is subject to limits and separate data-use terms."
-      },
-      "limits": {
-        "contextTokens": 1048576,
-        "maxOutputTokens": 65536
-      },
-      "guidance": {
-        "coding": {
-          "bestFor": "Editorial starting point: Implementing and reviewing a defined software change.",
-          "example": "Implement a small feature from a written specification and run its tests.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "debugging": {
-          "bestFor": "Editorial starting point: Investigating a reproducible software failure.",
-          "example": "Trace a failing test and propose a fix with verification steps.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "analysis": {
-          "bestFor": "Editorial starting point: Analyzing supplied data and checking assumptions.",
-          "example": "Summarize a supplied operational dataset and flag missing information.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "research": {
-          "bestFor": "Editorial starting point: Comparing supplied sources and identifying trade-offs.",
-          "example": "Compare the constraints in two supplied vendor documents.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "writing": {
-          "bestFor": "Editorial starting point: Drafting and revising content from supplied facts.",
-          "example": "Turn approved incident notes into a customer update.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        }
-      },
       "observations": [
         {
           "tasks": [
@@ -2863,27 +2801,89 @@
         "metrics": {
           "coding": {
             "benchmark": "FrontierCode-AA 2.0",
+            "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-hydrogen",
             "score": 36.3,
-            "unit": "%",
-            "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-hydrogen"
+            "unit": "%"
           },
           "agentic": {
             "benchmark": "AutomationBench-AA",
+            "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-hydrogen",
             "score": 74.4,
-            "unit": "%",
-            "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-hydrogen"
+            "unit": "%"
           },
           "instructionFollowing": {
             "benchmark": "GDP.pdf",
+            "sourceUrl": "https://www.benchleader.com/benchmarks/aa_gdp_pdf",
             "score": 30,
-            "unit": "%",
-            "sourceUrl": "https://www.benchleader.com/benchmarks/aa_gdp_pdf"
+            "unit": "%"
           },
           "intelligence": {
             "benchmark": "Artificial Analysis Intelligence Index v5.0.2",
             "score": 51,
             "unit": "index"
           }
+        }
+      },
+      "id": "gemini-4-hydrogen-high",
+      "name": "Gemini 4 Hydrogen",
+      "developer": "Google",
+      "provider": "Gemini API",
+      "modelId": "gemini-4-hydrogen",
+      "tier": "everyday",
+      "deployment": "hosted",
+      "availability": "available",
+      "setting": {
+        "label": "High",
+        "parameters": {
+          "generation_config.thinking_level": "high"
+        },
+        "note": "Google Interactions API thinking level. Task fit is editorial; actual token use and availability vary."
+      },
+      "description": "Google Gemini 4 Hydrogen for multimodal input and text output. Review output and data-handling requirements before use.",
+      "toolUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-hydrogen",
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cachedInput": 0.075,
+        "currency": "USD",
+        "verifiedAt": "2026-11-27",
+        "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen",
+        "note": "Standard paid Gemini API USD per million text tokens; output includes thinking tokens. Grounding and other charges excluded. Free tier is subject to limits and separate data-use terms."
+      },
+      "limits": {
+        "contextTokens": 1048576,
+        "maxOutputTokens": 65536
+      },
+      "guidance": {
+        "analysis": {
+          "bestFor": "Editorial starting point: Analyzing supplied data and checking assumptions.",
+          "example": "Summarize a supplied operational dataset and flag missing information.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "writing": {
+          "bestFor": "Editorial starting point: Drafting and revising content from supplied facts.",
+          "example": "Turn approved incident notes into a customer update.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "research": {
+          "bestFor": "Editorial starting point: Comparing supplied sources and identifying trade-offs.",
+          "example": "Compare the constraints in two supplied vendor documents.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "coding": {
+          "bestFor": "Editorial starting point: Implementing and reviewing a defined software change.",
+          "example": "Implement a small feature from a written specification and run its tests.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "debugging": {
+          "bestFor": "Editorial starting point: Investigating a reproducible software failure.",
+          "example": "Trace a failing test and propose a fix with verification steps.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
         }
       },
       "sources": [
@@ -2915,68 +2915,6 @@
       "reviewedAt": "2026-11-27"
     },
     {
-      "id": "gemini-4-neon-high",
-      "name": "Gemini 4 Neon",
-      "developer": "Google",
-      "provider": "Gemini API",
-      "modelId": "gemini-4-neon",
-      "tier": "balanced",
-      "deployment": "hosted",
-      "availability": "available",
-      "setting": {
-        "label": "High",
-        "parameters": {
-          "generation_config.thinking_level": "high"
-        },
-        "note": "Google Interactions API thinking level. Task fit is editorial; actual token use and availability vary."
-      },
-      "description": "Google Gemini 4 Neon for multimodal input and text output. Review output and data-handling requirements before use.",
-      "toolUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon",
-      "price": {
-        "input": 3,
-        "output": 15,
-        "cachedInput": 0.15,
-        "currency": "USD",
-        "verifiedAt": "2026-11-27",
-        "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-neon",
-        "note": "Standard paid Gemini API USD per million text tokens; output includes thinking tokens. Grounding and other charges excluded. "
-      },
-      "limits": {
-        "contextTokens": 1048576,
-        "maxOutputTokens": 65536
-      },
-      "guidance": {
-        "coding": {
-          "bestFor": "Editorial starting point: Implementing and reviewing a defined software change.",
-          "example": "Implement a small feature from a written specification and run its tests.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "debugging": {
-          "bestFor": "Editorial starting point: Investigating a reproducible software failure.",
-          "example": "Trace a failing test and propose a fix with verification steps.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "analysis": {
-          "bestFor": "Editorial starting point: Analyzing supplied data and checking assumptions.",
-          "example": "Summarize a supplied operational dataset and flag missing information.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "research": {
-          "bestFor": "Editorial starting point: Comparing supplied sources and identifying trade-offs.",
-          "example": "Compare the constraints in two supplied vendor documents.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "writing": {
-          "bestFor": "Editorial starting point: Drafting and revising content from supplied facts.",
-          "example": "Turn approved incident notes into a customer update.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        }
-      },
       "observations": [
         {
           "tasks": [
@@ -3013,27 +2951,89 @@
         "metrics": {
           "coding": {
             "benchmark": "FrontierCode-AA 2.0",
+            "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-hydrogen",
             "score": 43.3,
-            "unit": "%",
-            "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-hydrogen"
+            "unit": "%"
           },
           "agentic": {
             "benchmark": "AutomationBench-AA",
+            "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-hydrogen",
             "score": 79.2,
-            "unit": "%",
-            "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-hydrogen"
+            "unit": "%"
           },
           "instructionFollowing": {
             "benchmark": "GDP.pdf",
+            "sourceUrl": "https://www.benchleader.com/benchmarks/aa_gdp_pdf",
             "score": 33.4,
-            "unit": "%",
-            "sourceUrl": "https://www.benchleader.com/benchmarks/aa_gdp_pdf"
+            "unit": "%"
           },
           "intelligence": {
             "benchmark": "Artificial Analysis Intelligence Index v5.0.2",
             "score": 60,
             "unit": "index"
           }
+        }
+      },
+      "id": "gemini-4-neon-high",
+      "name": "Gemini 4 Neon",
+      "developer": "Google",
+      "provider": "Gemini API",
+      "modelId": "gemini-4-neon",
+      "tier": "balanced",
+      "deployment": "hosted",
+      "availability": "available",
+      "setting": {
+        "label": "High",
+        "parameters": {
+          "generation_config.thinking_level": "high"
+        },
+        "note": "Google Interactions API thinking level. Task fit is editorial; actual token use and availability vary."
+      },
+      "description": "Google Gemini 4 Neon for multimodal input and text output. Review output and data-handling requirements before use.",
+      "toolUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon",
+      "price": {
+        "input": 3,
+        "output": 15,
+        "cachedInput": 0.15,
+        "currency": "USD",
+        "verifiedAt": "2026-11-27",
+        "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-neon",
+        "note": "Standard paid Gemini API USD per million text tokens; output includes thinking tokens. Grounding and other charges excluded. "
+      },
+      "limits": {
+        "contextTokens": 1048576,
+        "maxOutputTokens": 65536
+      },
+      "guidance": {
+        "analysis": {
+          "bestFor": "Editorial starting point: Analyzing supplied data and checking assumptions.",
+          "example": "Summarize a supplied operational dataset and flag missing information.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "writing": {
+          "bestFor": "Editorial starting point: Drafting and revising content from supplied facts.",
+          "example": "Turn approved incident notes into a customer update.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "research": {
+          "bestFor": "Editorial starting point: Comparing supplied sources and identifying trade-offs.",
+          "example": "Compare the constraints in two supplied vendor documents.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "coding": {
+          "bestFor": "Editorial starting point: Implementing and reviewing a defined software change.",
+          "example": "Implement a small feature from a written specification and run its tests.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "debugging": {
+          "bestFor": "Editorial starting point: Investigating a reproducible software failure.",
+          "example": "Trace a failing test and propose a fix with verification steps.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
         }
       },
       "sources": [
@@ -3065,69 +3065,6 @@
       "reviewedAt": "2026-11-27"
     },
     {
-      "id": "gemini-4-carbon-high",
-      "name": "Gemini 4 Carbon",
-      "developer": "Google",
-      "provider": "Gemini API",
-      "modelId": "gemini-4-carbon",
-      "tier": "deep",
-      "deployment": "hosted",
-      "availability": "available",
-      "setting": {
-        "label": "High",
-        "parameters": {
-          "generation_config.thinking_level": "high"
-        },
-        "note": "Google Interactions API thinking level. Task fit is editorial; actual token use and availability vary."
-      },
-      "description": "Google Gemini 4 Carbon for multimodal input and text output. Review output and data-handling requirements before use.",
-      "toolUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon",
-      "price": {
-        "input": 2,
-        "output": 10,
-        "cachedInput": 0.1,
-        "currency": "USD",
-        "verifiedAt": "2026-11-27",
-        "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
-        "note": "Standard paid Gemini API USD per million text tokens; output includes thinking tokens. Grounding and other charges excluded. Introductory rates apply through November 30, 2026; from December 1 input/output/cache rates rise to $4/$20/$0.20 per million. Recheck before estimating.",
-        "validUntil": "2026-12-01T00:00:00Z"
-      },
-      "limits": {
-        "contextTokens": 1048576,
-        "maxOutputTokens": 65536
-      },
-      "guidance": {
-        "coding": {
-          "bestFor": "Editorial starting point: Implementing and reviewing a defined software change.",
-          "example": "Implement a small feature from a written specification and run its tests.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "debugging": {
-          "bestFor": "Editorial starting point: Investigating a reproducible software failure.",
-          "example": "Trace a failing test and propose a fix with verification steps.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "analysis": {
-          "bestFor": "Editorial starting point: Analyzing supplied data and checking assumptions.",
-          "example": "Summarize a supplied operational dataset and flag missing information.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "research": {
-          "bestFor": "Editorial starting point: Comparing supplied sources and identifying trade-offs.",
-          "example": "Compare the constraints in two supplied vendor documents.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        },
-        "writing": {
-          "bestFor": "Editorial starting point: Drafting and revising content from supplied facts.",
-          "example": "Turn approved incident notes into a customer update.",
-          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
-          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
-        }
-      },
       "observations": [
         {
           "tasks": [
@@ -3164,27 +3101,90 @@
         "metrics": {
           "coding": {
             "benchmark": "FrontierCode-AA 2.0",
+            "sourceUrl": "https://benchaudit.org/benchmarks/frontiercode-aa-2-0/",
             "score": 40.6,
-            "unit": "%",
-            "sourceUrl": "https://benchaudit.org/benchmarks/frontiercode-aa-2-0/"
+            "unit": "%"
           },
           "agentic": {
             "benchmark": "AutomationBench-AA",
+            "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
             "score": 77.8,
-            "unit": "%",
-            "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa"
+            "unit": "%"
           },
           "instructionFollowing": {
             "benchmark": "GDP.pdf",
+            "sourceUrl": "https://www.benchleader.com/benchmarks/aa_gdp_pdf",
             "score": 28.4,
-            "unit": "%",
-            "sourceUrl": "https://www.benchleader.com/benchmarks/aa_gdp_pdf"
+            "unit": "%"
           },
           "intelligence": {
             "benchmark": "Artificial Analysis Intelligence Index v5.0.2",
             "score": 60,
             "unit": "index"
           }
+        }
+      },
+      "id": "gemini-4-carbon-high",
+      "name": "Gemini 4 Carbon",
+      "developer": "Google",
+      "provider": "Gemini API",
+      "modelId": "gemini-4-carbon",
+      "tier": "deep",
+      "deployment": "hosted",
+      "availability": "available",
+      "setting": {
+        "label": "High",
+        "parameters": {
+          "generation_config.thinking_level": "high"
+        },
+        "note": "Google Interactions API thinking level. Task fit is editorial; actual token use and availability vary."
+      },
+      "description": "Google Gemini 4 Carbon for multimodal input and text output. Review output and data-handling requirements before use.",
+      "toolUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon",
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cachedInput": 0.1,
+        "currency": "USD",
+        "verifiedAt": "2026-11-27",
+        "validUntil": "2026-12-01T00:00:00Z",
+        "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
+        "note": "Standard paid Gemini API USD per million text tokens; output includes thinking tokens. Grounding and other charges excluded. Introductory rates apply through November 30, 2026; from December 1 input/output/cache rates rise to $4/$20/$0.20 per million. Recheck before estimating."
+      },
+      "limits": {
+        "contextTokens": 1048576,
+        "maxOutputTokens": 65536
+      },
+      "guidance": {
+        "analysis": {
+          "bestFor": "Editorial starting point: Analyzing supplied data and checking assumptions.",
+          "example": "Summarize a supplied operational dataset and flag missing information.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "writing": {
+          "bestFor": "Editorial starting point: Drafting and revising content from supplied facts.",
+          "example": "Turn approved incident notes into a customer update.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "research": {
+          "bestFor": "Editorial starting point: Comparing supplied sources and identifying trade-offs.",
+          "example": "Compare the constraints in two supplied vendor documents.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "coding": {
+          "bestFor": "Editorial starting point: Implementing and reviewing a defined software change.",
+          "example": "Implement a small feature from a written specification and run its tests.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
+        },
+        "debugging": {
+          "bestFor": "Editorial starting point: Investigating a reproducible software failure.",
+          "example": "Trace a failing test and propose a fix with verification steps.",
+          "limitation": "Verify outputs, sources, and technical claims; provider access does not imply company approval.",
+          "stepUp": "Try a more capable configuration or seek a second review when the task is complex."
         }
       },
       "sources": [
@@ -3447,6 +3447,29 @@
           "retrievedAt": "2026-11-27T06:02:50+00:00"
         }
       ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "qwen.qwen-code.v0-29-0.2026-11-28",
+      "title": "Qwen Code 0.29.0 adds managed-task recovery and persistent workspace memory",
+      "summary": "Qwen Code 0.29.0, released November 28, adds recovery for interrupted managed turns after broker failover once the original result and checkpoint are verified. Workspace memory now persists across task worktrees. Custom-provider setup can fetch model candidates from OpenAI- and Anthropic-compatible endpoints, while Web Shell adds controls for scheduled tasks.",
+      "whyItMatters": "Teams evaluating hosted coding agents can test recovery and shared workspace context across long-running automation tasks.",
+      "suggestedAction": "Trial version 0.29.0 in a test workspace, verify recovery after a broker restart, and check memory behavior across task worktrees before adopting it.",
+      "tags": [
+        "coding-tools",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+        "publisher": "Qwen",
+        "publishedDate": "2026-11-28",
+        "eventDate": "2026-11-28",
+        "retrievedAt": "2026-11-30T06:05:14+00:00"
+      },
+      "additionalSources": [],
       "supersedesEventKey": null
     }
   ]
