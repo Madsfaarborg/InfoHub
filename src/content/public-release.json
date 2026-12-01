@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-11-30T07-06-16-213Z-96883eac",
-  "generatedAt": "2026-11-30T07:06:16.213Z",
+  "revision": "2026-12-01T06-01-55-205Z-25eeebe2",
+  "generatedAt": "2026-12-01T06:01:55.206Z",
   "models": [
     {
       "observations": [
@@ -3468,6 +3468,151 @@
         "publishedDate": "2026-11-28",
         "eventDate": "2026-11-28",
         "retrievedAt": "2026-11-30T06:05:14+00:00"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.gemini-4-carbon.standard-rates.2026-12-01",
+      "title": "Gemini 4 Carbon standard token rates double on December 1",
+      "summary": "Google’s published Gemini Developer API schedule ends Gemini 4 Carbon’s introductory pricing on December 1. Standard input rises from $2 to $4, output including thinking from $10 to $20, and implicit cached input from $0.10 to $0.20 per million tokens, all in USD. The model remains paid-tier only.",
+      "whyItMatters": "Workload estimates and model comparisons using the introductory rates now understate token costs.",
+      "suggestedAction": "Update internal estimates and verify current billing for gemini-4-carbon before allocating new production traffic.",
+      "tags": [
+        "models-and-pricing"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/pricing",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-01",
+        "retrievedAt": "2026-12-01T06:00:41+00:00"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.claude-sonnet-4-5.api-retirement.2026-11-30",
+      "title": "Claude Sonnet 4.5 retires on the Claude API",
+      "summary": "Anthropic retired claude-sonnet-4-5-20250929 and its claude-sonnet-4-5 alias on November 30. Requests on the Claude API now return errors. Anthropic recommends Claude Sonnet 5.5 and provides a migration guide. Partner-operated platforms have their own retirement schedules, so deployments through Amazon Bedrock or Google-managed hosting require a separate check.",
+      "whyItMatters": "Older automation and customer applications can fail until their model configuration is migrated.",
+      "suggestedAction": "Inventory both retired IDs, migrate affected Claude API callers to a supported model and run representative integration tests.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-11-30",
+        "retrievedAt": "2026-12-01T06:00:41+00:00"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-11-30",
+          "eventDate": "2026-11-30",
+          "retrievedAt": "2026-12-01T06:00:41+00:00"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "github.copilot.opus-4-8-fast.removal.2026-11-30",
+      "title": "GitHub removes Claude Opus 4.8 fast from Copilot",
+      "summary": "GitHub removed Claude Opus 4.8 (fast) from all Copilot experiences on November 30, including chat, inline edits, agent modes and completions. It is absent from the model picker. GitHub recommends the latest Claude Opus model, with availability for Business and Enterprise users depending on default model enablement and administrator policies.",
+      "whyItMatters": "Teams with documented fast-mode workflows need to select and validate a supported replacement.",
+      "suggestedAction": "Update team instructions and model policies, then test the supported Opus option on representative coding tasks.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+        "publisher": "GitHub",
+        "publishedDate": "2026-11-30",
+        "eventDate": "2026-11-30",
+        "retrievedAt": "2026-12-01T06:00:41+00:00"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "openai.legacy-platform-and-image-retirements.2026-11-30-12-01",
+      "title": "OpenAI lists legacy platform and image services as retired",
+      "summary": "OpenAI’s deprecation table lists November 30 shutdowns for Agent Builder, reusable prompt objects and the /v1/prompts endpoint, and Evals API and dashboard workflows. It also lists December 1 retirements for gpt-image-1-mini, gpt-image-1.5 and its dated snapshot, and chatgpt-image-latest. Listed image replacements are gpt-image-2.6-sunburst and gpt-image-2.6-flare.",
+      "whyItMatters": "Legacy evaluation, agent and campaign-image integrations may require migration before they can run successfully.",
+      "suggestedAction": "Audit the listed endpoints and model IDs, then follow OpenAI’s migration guidance and validate replacement workflows.",
+      "tags": [
+        "coding-tools",
+        "creative-tools"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://developers.openai.com/api/docs/deprecations",
+        "publisher": "OpenAI",
+        "publishedDate": null,
+        "eventDate": "2026-12-01",
+        "retrievedAt": "2026-12-01T06:00:41+00:00"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "github.copilot.jetbrains.automation-preview.2026-11-30",
+      "title": "Copilot for JetBrains adds scheduled automation in preview",
+      "summary": "GitHub’s November 30 JetBrains update introduces scheduled Copilot tasks in preview. Copilot agent can use Microsoft Foundry and Azure OpenAI models with a selectable thinking effort. The built-in JetBrains MCP server integration is generally available for IDEs 2026.1 and later. Copilot updates now require JetBrains IDE 2025.3 or later.",
+      "whyItMatters": "Developers can evaluate recurring coding work and hosted model configurations within their existing IDE.",
+      "suggestedAction": "Update the Copilot plugin and supported IDE, then pilot a bounded scheduled task with reviewed permissions and results.",
+      "tags": [
+        "coding-tools",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+        "publisher": "GitHub",
+        "publishedDate": "2026-11-30",
+        "eventDate": "2026-11-30",
+        "retrievedAt": "2026-12-01T06:00:41+00:00"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "wiz.green-agent.ga-and-remediation-previews.2026-11-30",
+      "title": "Wiz announces Green Agent GA and code remediation previews",
+      "summary": "Wiz’s November 30 announcement makes Green Agent generally available for investigation and remediation guidance using Security Graph context. Cloud Remediation and Response is also GA. Code-to-Cloud Agent and Cloud Guardrails are public previews, while Custom Agents remains a private preview. These stages distinguish available remediation capabilities from features still being evaluated.",
+      "whyItMatters": "Security teams can assess agent-assisted remediation against their existing issue ownership and change-control processes.",
+      "suggestedAction": "Confirm product access and preview terms, then evaluate guidance against a small set of known issues before enabling remediation actions.",
+      "tags": [
+        "cybersecurity",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://www.wiz.io/blog/wiz-at-reinvent-2026",
+        "publisher": "Wiz",
+        "publishedDate": "2026-11-30",
+        "eventDate": "2026-11-30",
+        "retrievedAt": "2026-12-01T06:00:41+00:00"
       },
       "additionalSources": [],
       "supersedesEventKey": null
