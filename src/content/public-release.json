@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-01T06-01-55-205Z-25eeebe2",
-  "generatedAt": "2026-12-01T06:01:55.206Z",
+  "revision": "2026-12-02T06-06-08-440Z-04bf0302",
+  "generatedAt": "2026-12-02T06:06:08.441Z",
   "models": [
     {
       "observations": [
@@ -3613,6 +3613,108 @@
         "publishedDate": "2026-11-30",
         "eventDate": "2026-11-30",
         "retrievedAt": "2026-12-01T06:00:41+00:00"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "amazon.ergo-1-0.open-weights-bedrock.2026-12-01",
+      "title": "Amazon releases Ergo-1.0 with open weights and Bedrock access",
+      "summary": "Amazon launched Ergo-1.0 on December 1 with downloadable weights and a one-million-token context window. Bedrock Global cross-Region inference costs USD 1 per million input tokens and USD 3 per million output tokens. Access uses US Geo or Global cross-Region profiles; in-Region inference is unsupported. Self-hosting is governed by the Amazon Ergo Open-Weights License.",
+      "whyItMatters": "Teams evaluating coding agents gain another deployment option, with regional routing and licensing constraints to check before customer use.",
+      "suggestedAction": "Review the license and permitted processing regions, then benchmark a bounded coding workload before considering adoption.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "publisher": "AWS",
+        "publishedDate": null,
+        "eventDate": "2026-12-01",
+        "retrievedAt": "2026-12-02T06:05:13.660Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.managed-agents.bedrock-beta.2026-12-01",
+      "title": "Claude Managed Agents enters beta on Amazon Bedrock",
+      "summary": "Anthropic announced Claude Managed Agents in beta on Amazon Bedrock on December 1. AWS operates and bills the service, and requests use AWS credentials. Built-in tools run in the customer’s AWS account or on their machine. The documented integration supports AgentCore Runtime containers, IAM-controlled MCP access through AgentCore Gateway, and EventBridge scheduling.",
+      "whyItMatters": "MSP teams can evaluate managed Claude workflows within existing AWS identity and operations processes.",
+      "suggestedAction": "Confirm supported regions and beta access, then pilot a limited workflow with explicit tool permissions and approval handling.",
+      "tags": [
+        "coding-tools",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/managed-agents/amazon-bedrock",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-01",
+        "retrievedAt": "2026-12-02T06:05:13.660Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-01",
+          "eventDate": "2026-12-01",
+          "retrievedAt": "2026-12-02T06:05:13.660Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "openai.daybreak.bedrock-access.2026-12-01",
+      "title": "OpenAI expands Daybreak model access on Amazon Bedrock",
+      "summary": "OpenAI announced that eligible AWS customers can access GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue for defensive security work. Its December 1 announcement also identifies Amazon Bedrock Managed Agents for OpenAI as a public preview. GPT-6.2 Cyber is coming soon to Bedrock, rather than available now.",
+      "whyItMatters": "Security teams using AWS can assess these access paths for vulnerability review without treating an announced future model as deployable.",
+      "suggestedAction": "Check Daybreak eligibility and model access, then evaluate an authorized defensive workflow while retaining human review of findings and patches.",
+      "tags": [
+        "cybersecurity",
+        "models-and-pricing",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+        "publisher": "OpenAI",
+        "publishedDate": "2026-12-01",
+        "eventDate": "2026-12-01",
+        "retrievedAt": "2026-12-02T06:05:13.660Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.gemini-2-5.automatic-routing.2026-12-01",
+      "title": "Gemini 2.5 Pro and Flash requests now route to newer models",
+      "summary": "Effective December 1, Gemini API requests to gemini-2.5-pro automatically route to gemini-3.8-flash at the replacement model’s rates. Requests to gemini-2.5-flash route to gemini-3.5-flash-lite at its rates. Google recommends updating model strings and reviewing migration guides for breaking API changes. The gemini-2.5-flash-lite model remains available and is not deprecated.",
+      "whyItMatters": "Existing automations may now use different models and billing rates without a configuration change.",
+      "suggestedAction": "Inventory affected model IDs, review migration requirements and replacement pricing, and run regression tests before updating explicit model selections.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/changelog",
+        "publisher": "Google",
+        "publishedDate": "2026-12-01",
+        "eventDate": "2026-12-01",
+        "retrievedAt": "2026-12-02T06:05:13.660Z"
       },
       "additionalSources": [],
       "supersedesEventKey": null
