@@ -866,3 +866,18 @@ html[data-input="keyboard"]::view-transition-group(*), html[data-input="keyboard
   .benchmark-card-footer { padding-inline: 20px; }
 }
 .benchmark-point-label { fill: #34393e; font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; paint-order: stroke; stroke: white; stroke-width: 4px; stroke-linejoin: round; }
+
+/* Model overview switch and local comparison */
+.model-view-switch { display: inline-flex; gap: 4px; padding: 5px; margin-bottom: 36px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.model-view-switch button { padding: 11px 18px; border: 0; border-radius: 10px; background: transparent; color: var(--secondary); font-weight: 600; cursor: pointer; }
+.model-view-switch button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.local-intro { max-width: 80ch; color: var(--secondary); font-size: 14px; line-height: 1.6; margin-bottom: 22px; }
+.local-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.local-table { width: 100%; min-width: 1050px; }
+.local-table th small { display: block; color: var(--muted); font-weight: 400; margin-top: 5px; }
+.local-table tbody th { text-align: left; }
+.local-table tbody th strong { font-size: 14px; }
+.local-table td, .local-table th { padding: 18px 16px; }
+.local-table thead th { background: #fbfbfa; vertical-align: bottom; }
+.local-table tbody tr:last-child > * { border-bottom: 0; }
+@media (max-width: 700px) { .local-scroll { margin-right: -8px; } .model-view-switch { margin-bottom: 28px; } }
