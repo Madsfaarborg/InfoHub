@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-02T06-06-08-440Z-04bf0302",
-  "generatedAt": "2026-12-02T06:06:08.441Z",
+  "revision": "2026-12-03T06-00-31-819Z-406d9808",
+  "generatedAt": "2026-12-03T06:00:31.819Z",
   "models": [
     {
       "observations": [
@@ -3715,6 +3715,147 @@
         "publishedDate": "2026-12-01",
         "eventDate": "2026-12-01",
         "retrievedAt": "2026-12-02T06:05:13.660Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.gemini-4-live-and-translate.release.2026-12-02",
+      "title": "Google releases Gemini 4 Live and Live Translate",
+      "summary": "Google released gemini-4-live and gemini-4-live-translate on the Gemini Live API on December 2. Live supports selectable thinking levels and asynchronous tool use. Live Translate provides real-time speech translation across more than 70 languages and optional preset voices; it does not support tools. Both can be tried through Google AI Studio.",
+      "whyItMatters": "Teams can evaluate voice assistants and multilingual customer conversations using distinct agent and translation configurations.",
+      "suggestedAction": "Try the models in Google AI Studio, then test language coverage, tool permissions and response behavior on a representative support scenario.",
+      "tags": [
+        "models-and-pricing",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/live-api",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-02",
+        "retrievedAt": "2026-12-03T06:00:12.077Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "publisher": "Google",
+          "publishedDate": "2026-12-02",
+          "eventDate": "2026-12-02",
+          "retrievedAt": "2026-12-03T06:00:12.077Z"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/live-api/live-translate",
+          "publisher": "Google",
+          "publishedDate": null,
+          "eventDate": "2026-12-02",
+          "retrievedAt": "2026-12-03T06:00:12.077Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "aws.ops-agent.networking-preview.2026-12-02",
+      "title": "AWS Ops Agent adds a networking specialist in preview",
+      "summary": "AWS introduced a networking specialist for Ops Agent in preview on December 2. It builds network topology across accounts and Regions and supports connectivity, firewall and isolation investigations using automated reasoning. The preview has no charge in selected AWS Regions, including Frankfurt, Ireland and Stockholm. Teams enable the specialist in their Agent Space.",
+      "whyItMatters": "Network operations teams gain a new way to investigate AWS connectivity and isolation alongside existing monitoring and change records.",
+      "suggestedAction": "Confirm regional availability, add the Networking specialist to a test Agent Space and compare its findings with known topology and incidents.",
+      "tags": [
+        "networking",
+        "cybersecurity",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+        "publisher": "AWS",
+        "publishedDate": "2026-12-02",
+        "eventDate": "2026-12-02",
+        "retrievedAt": "2026-12-03T06:00:12.077Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+          "publisher": "AWS",
+          "publishedDate": "2026-12-02",
+          "eventDate": "2026-12-02",
+          "retrievedAt": "2026-12-03T06:00:12.077Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "aws.ops-agent.code-change-risk-analysis.ga.2026-12-02",
+      "title": "AWS makes Ops Agent code change risk analysis generally available",
+      "summary": "AWS made Ops Agent code change risk analysis generally available on December 2, using connected repositories and application topology to review production risks. Teams can configure static analysis or verification testing per branch. The former release testing preview ended on December 2. Analysis carries no additional charge through February 2, 2027, in supported commercial Regions.",
+      "whyItMatters": "Development and operations teams can assess infrastructure-related deployment risks while preparing for the retired preview workflow and future billing.",
+      "suggestedAction": "Review preview integrations, connect a test repository and configure review depth in .aws-code-review.yaml before enabling automatic pull request analysis.",
+      "tags": [
+        "coding-tools",
+        "microsoft-and-cloud",
+        "work-practices"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+        "publisher": "AWS",
+        "publishedDate": "2026-12-02",
+        "eventDate": "2026-12-02",
+        "retrievedAt": "2026-12-03T06:00:12.077Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "aws.ai-factories.claude-openai.on-premises.2026-12-02",
+      "title": "AWS AI Factories adds Claude and OpenAI inference in customer data centers",
+      "summary": "AWS announced on December 2 that AI Factories now offers Anthropic Claude and OpenAI models through Amazon Bedrock with inference running in customers’ own data centers. AI Factories supplies dedicated, AWS-managed infrastructure and services rather than downloadable model weights. Model availability varies by geography, so the announcement does not establish access to every model in every location.",
+      "whyItMatters": "Organizations with data location requirements have another managed deployment option to assess for enterprise AI projects.",
+      "suggestedAction": "Confirm exact model versions, geographic availability, commercial terms and data handling before including AI Factories in a customer architecture.",
+      "tags": [
+        "models-and-pricing",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+        "publisher": "AWS",
+        "publishedDate": "2026-12-02",
+        "eventDate": "2026-12-02",
+        "retrievedAt": "2026-12-03T06:00:12.077Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "microsoft.power-platform.prompt-model-migration.europe.2026-12-02",
+      "title": "Microsoft migrates Power Platform prompt models in European environments",
+      "summary": "Microsoft documents automatic prompt-model migration for Copilot Studio, Power Automate and Power Apps: European environments, including the UK, retire affected models on December 2; other regions follow December 7. Replacement tiers use GPT-6 Luna, ChatGPT-latest and GPT-6 Reasoning. Tier pricing stays unchanged, while response behavior and token consumption can change.",
+      "whyItMatters": "Business workflows may produce different wording, formatting or structured outputs after their environment’s automatic migration.",
+      "suggestedAction": "Check environment region and prompt tier, rerun representative workflow tests and review consumption before the December 7 migration in other regions.",
+      "tags": [
+        "business-productivity",
+        "microsoft-and-cloud",
+        "models-and-pricing"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/prompt-model-availability",
+        "publisher": "Microsoft",
+        "publishedDate": null,
+        "eventDate": "2026-12-02",
+        "retrievedAt": "2026-12-03T06:00:12.077Z"
       },
       "additionalSources": [],
       "supersedesEventKey": null
