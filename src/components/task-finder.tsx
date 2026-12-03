@@ -25,6 +25,13 @@ export function TaskFinder({ models, initialCategory, home = false }: { models: 
   const [priority, setPriority] = useState<Priority>("value");
   const [localOnly, setLocalOnly] = useState(false);
   const input = useRef<HTMLInputElement>(null);
+  const resultsHeading = useRef<HTMLHeadingElement>(null);
+  const shouldFocusResults = useRef(false);
+  useEffect(() => {
+    if (!shouldFocusResults.current || !resultsHeading.current) return;
+    shouldFocusResults.current = false;
+    resultsHeading.current.focus();
+  });
   useEffect(() => {
     const focusSearch = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement;
@@ -42,11 +49,11 @@ export function TaskFinder({ models, initialCategory, home = false }: { models: 
   const results = category ? recommend(models, category, { priority, localOnly, complexity: interpretation.complexity, imageWorkflow }) : [];
   const localSetups = category ? models.filter(model => model.deployment === "local" && model.availability === "setup-required" && guidanceFor(model, category, imageWorkflow)) : [];
   const showResults = submitted || !!initialCategory;
-  const example = recommend(models, "coding", { priority: "value", localOnly: false, complexity: "routine", imageWorkflow: "concepts" })[0];
   const { hero, capture } = useFirstResult(showResults);
   const resultMotion = useReveal<HTMLElement>([showResults, category, priority, localOnly, interpretation.complexity, imageWorkflow]);
-  function choose(id: CategoryId) {
-    capture();
+  function choose(id: CategoryId, focusResults = true) {
+    shouldFocusResults.current = home && focusResults;
+    if (!home) capture();
     setCategory(id);
     setSubmitted(true);
     setInterpretation(current => ({
@@ -54,42 +61,52 @@ export function TaskFinder({ models, initialCategory, home = false }: { models: 
       imageWorkflow: id === "images" ? interpretImageWorkflow(query) : undefined,
     }));
   }
-  function submit(event: React.FormEvent) {
-    event.preventDefault();
-    if (!query.trim()) return;
-    capture();
-    const next = interpretTask(query);
+  function findTask(text: string) {
+    if (!text.trim()) return;
+    shouldFocusResults.current = home;
+    if (!home) capture();
+    const next = interpretTask(text);
     setInterpretation(next);
     setCategory(next.category);
     setLocalOnly(next.localOnly);
     setPriority(next.priority ?? (interpretation.priority ? "value" : priority));
     setSubmitted(true);
   }
+  const Title = home ? "h2" : "h1";
   return <>
-    <section ref={hero} className={showResults ? "hero hero-compact" : home ? "hero hero-home" : "hero"} aria-labelledby="hero-title">
-      <div className="hero-main">
-      <h1 id="hero-title">{showResults ? "Find a model" : <>Choose the right model<br /> for the job</>}</h1>
-      <p className="hero-description">Find AI tools for images, campaigns, slides, spreadsheets, and technical work. See which settings to start with and what they cost.</p>
-      <form className="search-form" onSubmit={submit} role="search">
-        <Search size={21} strokeWidth={1.6} aria-hidden="true" />
-        <label htmlFor="task-search" className="sr-only">What do you need to get done?</label>
-        <input ref={input} id="task-search" value={query} onChange={event => setQuery(event.target.value)} placeholder="What do you need to get done?" autoComplete="off" maxLength={2000} />
-        <kbd className="search-shortcut">/</kbd>
-        <button type="submit" className="search-submit" aria-label="Find a model" disabled={!query.trim()}><ArrowRight size={20} aria-hidden="true" /></button>
-      </form>
-      <p className="search-help"><LockKeyhole size={12} aria-hidden="true" />Your task stays in this browser</p>
+    <section ref={hero} className={home ? "picker-panel" : showResults ? "hero hero-compact" : "hero"} aria-labelledby="hero-title">
+      <div className="picker-intro">
+        {home ? <p className="picker-label">Model picker</p> : null}
+        <Title id="hero-title">{home ? "What are you working on?" : showResults ? "Find a model" : "Choose the right model for the job"}</Title>
+        <p className="hero-description">{home ? "Describe the work in your own words or choose a category to get a starting point." : "Find AI tools for images, campaigns, slides, spreadsheets, and technical work. See which settings to start with and what they cost."}</p>
       </div>
-      {home && !showResults && example ? <aside className="hero-example" aria-label="Example recommendation"><p className="example-label">Example task</p><h2>Write a small Python script</h2><div className="example-recommendation"><span>Suggested starting point · {example.model.setting.label}</span><strong>{example.model.name}</strong><p>{example.guidance.bestFor}</p><span>{example.model.provider}</span></div><button type="button" onClick={() => { setQuery("Write a small Python script"); choose("coding"); }}>Try this task <ArrowRight size={17} aria-hidden="true" /></button></aside> : null}
-      <div className="task-shortcuts" aria-label="Choose a task">{categories.map(item => <button key={item.id} onClick={() => choose(item.id)} aria-pressed={category === item.id} className={category === item.id ? "task-chip selected" : "task-chip"}><CategoryIcon category={item.id} size={16} />{item.name}</button>)}</div>
+      <div className="picker-controls">
+        <form className="search-form" onSubmit={event => { event.preventDefault(); findTask(query); }} role="search">
+          <Search size={21} strokeWidth={1.6} aria-hidden="true" />
+          <label htmlFor="task-search" className="sr-only">What do you need to get done?</label>
+          <input ref={input} id="task-search" value={query} onChange={event => setQuery(event.target.value)} placeholder={home ? "Describe your task" : "What do you need to get done?"} autoComplete="off" maxLength={2000} />
+          <kbd className="search-shortcut">/</kbd>
+          <button type="submit" className="search-submit" aria-label="Find a model" disabled={!query.trim()}><ArrowRight size={20} aria-hidden="true" /></button>
+        </form>
+        <div className="picker-form-meta">
+          <p className="search-help"><LockKeyhole size={12} aria-hidden="true" />Your task stays in this browser</p>
+          {home ? <button className="text-button picker-example" type="button" onClick={() => {
+            const text = "Write a small Python script";
+            setQuery(text);
+            findTask(text);
+          }}>Try a Python script <ArrowUpRight size={14} aria-hidden="true" /></button> : null}
+        </div>
+        <div className="task-shortcuts" role="group" aria-label="Choose a task">{categories.map(item => <button type="button" key={item.id} onClick={() => choose(item.id)} aria-pressed={category === item.id} className={category === item.id ? "task-chip selected" : "task-chip"}><CategoryIcon category={item.id} size={16} />{item.name}</button>)}</div>
+      </div>
     </section>
-    {showResults ? <section ref={resultMotion} className="results-section content-width" aria-labelledby="results-heading">
-      <div className="section-heading"><div><h2 id="results-heading">{selected ? selected.name : interpretation.alternatives.length ? "Which part should the model help with?" : "Choose a task category"}</h2><p>{selected ? selected.description : interpretation.alternatives.length ? "Choose the main goal to see model recommendations." : "Pick the category that best describes your task."}</p></div><span className="small muted" aria-live="polite">{selected ? results.length + (results.length === 1 ? " suggestion" : " suggestions") : ""}</span></div>
+    {showResults ? <section ref={resultMotion} className={home ? "results-section picker-results" : "results-section content-width"} aria-labelledby="results-heading">
+      <div className="section-heading"><div><h2 id="results-heading" tabIndex={-1} ref={resultsHeading}>{selected ? selected.name : interpretation.alternatives.length ? "Which part should the model help with?" : "Choose a task category"}</h2><p>{selected ? selected.description : interpretation.alternatives.length ? "Choose the main goal to see model recommendations." : "Pick the category that best describes your task."}</p></div><span className="small muted" aria-live="polite">{selected ? results.length + (results.length === 1 ? " suggestion" : " suggestions") : ""}</span></div>
       {category ? <>
         <details className="refinement-panel"><summary>Refine your results{localOnly ? " · Local models only" : ""}</summary><div className="result-controls" aria-label="Adjust task interpretation" role="group">
           <div className="control-group">
             <label htmlFor="task-category">Task</label>
             <Dropdown id="task-category" label="Task" value={category}
-              onChange={value => choose(value as CategoryId)}
+              onChange={value => choose(value as CategoryId, false)}
               options={categories.map(item => ({ value: item.id, label: item.name }))} />
           </div>
           {isImage ? (
@@ -127,7 +144,7 @@ export function TaskFinder({ models, initialCategory, home = false }: { models: 
         </div>}
         {isImage ? <p className="results-footnote">Use approved reference assets and check product details, spelling, and brand colors before publishing.</p> : null}
       </> : <div className="category-picker">{(interpretation.alternatives.length ? categories.filter(item => interpretation.alternatives.includes(item.id)) : categories).map(item => <button key={item.id} onClick={() => choose(item.id)}><CategoryIcon category={item.id} /><span><strong>{item.name}</strong><span>{item.description}</span></span><ArrowRight size={17} /></button>)}</div>}
-      <p className="results-footnote"><Link className="text-button" href="/models">Browse curated model settings <ArrowRight size={14} aria-hidden="true" /></Link></p>
+      <p className="results-footnote"><Link className="text-button" href="/models">Browse curated model settings <ArrowRight size={14} aria-hidden="true" /></Link>{home ? <Link className="text-button" href="/compare">Compare models <ArrowRight size={14} aria-hidden="true" /></Link> : null}</p>
     </section> : null}
   </>;
 }

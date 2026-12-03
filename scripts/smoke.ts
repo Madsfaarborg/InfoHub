@@ -78,6 +78,15 @@ async function smoke() {
       }
       if (route === "/") {
         assert.match(html, /href="\/frontier-personalities"[^>]*>Frontier Personalities<\/a>/);
+        assert.match(html, /href="#model-picker"/);
+        assert.match(html, /id="model-picker"/);
+        assert.match(html, /id="task-search"/);
+        for (const image of ["optical-path", "optical-choices"]) {
+          const asset = await request(`/images/${image}.webp`);
+          assert.equal(asset.status, 200, `Missing homepage artwork: ${image}`);
+          assert.match(asset.headers.get("content-type") ?? "", /image\/webp/);
+          await asset.body?.cancel();
+        }
       }
       if (route === "/frontier-personalities") {
         assert.match(html.match(/<a [^>]*href="\/frontier-personalities"[^>]*>/)?.[0] ?? "", /aria-current="page"/);

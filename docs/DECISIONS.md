@@ -33,3 +33,9 @@
 ## 27 November 2026
 
 - Use short, interruptible motion to clarify navigation and changing results. Keep state and keyboard interaction immediate, respect reduced-motion preferences, and preserve native disclosures. CSS and browser animation APIs cover the shared controls; React view transitions enhance supported route and model-identity changes without an added animation dependency. See `MOTION_PLAN.md` for the audit, research and optional follow-up experiments.
+
+
+## 30 November 2026
+
+- Use the homepage as a guided entry point. Lead with the task picker, then offer model research and the latest AI news. Keep the five working areas directly reachable from the same navigation.
+- Use ivory, deep teal, and chartreuse across shared UI tokens. Reserve translucent glass for the floating navigation. Use static, locally served hero artwork and keep the picker working with the existing catalog and browser-only task interpretation.

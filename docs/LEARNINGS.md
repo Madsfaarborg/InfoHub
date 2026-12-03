@@ -38,3 +38,7 @@
 
 - A closing animated menu must immediately leave the accessibility and pointer interaction paths, even while its visual exit is finishing. The dropdown measures available viewport space on opening and responds to scrolling and resizing.
 - For local validation in the restricted environment, the pinned analytics 2.0.1 package was unavailable in the package cache; the cached 1.6.1 package was used only in the isolated local install. The remote CI must validate the pinned dependency.
+
+## 30 November 2026
+
+- The sticky navigation needs a shared scroll offset for chapter links, benchmark jumps, and keyboard focus. Exercise the homepage anchor and result focus at desktop and narrow widths, and check that the production server serves both WebP assets.
