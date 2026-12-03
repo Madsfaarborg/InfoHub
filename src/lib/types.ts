@@ -111,7 +111,8 @@ export interface NewsSource {
   eventDate: string | null;
   retrievedAt: string;
 }
-export type NewsTag = "models-and-pricing" | "coding-tools" | "networking" | "cybersecurity" | "microsoft-and-cloud" | "work-practices" | "creative-tools" | "business-productivity";
+export const newsTags = ["models-and-pricing", "coding-tools", "networking", "cybersecurity", "microsoft-and-cloud", "work-practices", "creative-tools", "business-productivity", "local-ai"] as const;
+export type NewsTag = (typeof newsTags)[number];
 export interface NewsItem {
   eventKey: string;
   title: string;

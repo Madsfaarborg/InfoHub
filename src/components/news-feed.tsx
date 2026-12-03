@@ -6,6 +6,7 @@ import { NewsList } from "./news-list";
 
 const filters: { id: NewsTag | "all"; label: string }[] = [
   { id: "all", label: "All notes" },
+  { id: "local-ai", label: "Local AI" },
   { id: "creative-tools", label: "Creative tools" },
   { id: "business-productivity", label: "Business productivity" },
   { id: "models-and-pricing", label: "Models & pricing" },
