@@ -33,3 +33,7 @@
 ## 27 November 2026
 
 - Use short, interruptible motion to clarify navigation and changing results. Keep state and keyboard interaction immediate, respect reduced-motion preferences, and preserve native disclosures. CSS and browser animation APIs cover the shared controls; React view transitions enhance supported route and model-identity changes without an added animation dependency. See `MOTION_PLAN.md` for the audit, research and optional follow-up experiments.
+
+## 3 December 2026
+
+- Keep the local model comparison separate from the published task recommendations. Show developer-reported scores with model-card links, evaluation differences and unreported values; memory bands are approximate quantized starting points, not deployment guarantees.

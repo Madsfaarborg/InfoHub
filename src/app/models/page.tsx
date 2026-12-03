@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { ModelCatalogTable, type ModelCatalogRow } from "@/components/model-catalog-table";
+import type { ModelCatalogRow } from "@/components/model-catalog-table";
+import { ModelOverview } from "@/components/model-overview";
 import { readCatalog } from "@/lib/repository";
 import { formatUsd, priceIsStale } from "@/lib/cost";
 import { groupModelFamilies } from "@/lib/model-families";
@@ -12,7 +13,7 @@ export const metadata: Metadata = { title: "Model catalog" };
 
 export default async function ModelsPage() {
   const { bundle, warning } = await readCatalog();
-  const families = groupModelFamilies(bundle.models);
+  const families = groupModelFamilies(bundle.models.filter(model => model.deployment !== "local"));
   const images = bundle.models.filter(model => model.image);
   const rows: ModelCatalogRow[] = families.map(family => ({
     id: family.id,
@@ -36,7 +37,7 @@ export default async function ModelsPage() {
           <Link className="text-button" href="/compare">Compare cost and measured quality <ArrowRight size={16} aria-hidden="true" /></Link>
         </div>
       </header>
-      {rows.length ? <ModelCatalogTable rows={rows} /> : <p>No model settings have been published yet.</p>}
+      <ModelOverview rows={rows} />
       <ModelDirectorySection title="Image models and tools" models={images} now={new Date()} />
     </div>
   );
