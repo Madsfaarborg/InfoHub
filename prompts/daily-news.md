@@ -34,7 +34,7 @@ Prioritize:
 5. Microsoft/cloud operations relevant to MSP delivery, including security and administration changes that affect AI use.
 6. Image generation and editing, marketing workflows, and creative tools. Include changes to output size, visual controls, model access, image pricing, or features that affect a real campaign workflow. Use the `creative-tools` tag.
 7. Presentation, spreadsheet, research, writing, and sales enablement tools with a concrete business use. Use the `business-productivity` tag.
-8. Local AI and open-weight models: new or materially updated model weights, useful quantizations, local inference runtimes, hardware support, and tooling for running or building with models locally. Cover practical desktop and workstation use, including Apple Silicon and NVIDIA systems, when supported by evidence. Tag these items `local-ai`; add other applicable tags when useful.
+8. Local & open models: new or materially updated model weights, useful quantizations, local inference runtimes, hardware support, and tooling for running or building with models locally. Cover practical desktop and workstation use, including Apple Silicon and NVIDIA systems, when supported by evidence. Tag these items `local-ai` (displayed as “Local & open models”); add other applicable tags when useful.
 9. Other AI developments only when the impact on a model, its access, or its practical use is clear.
 
 Prefer official product documentation, release notes, provider pricing pages, vendor security advisories, original research, and named benchmark methodologies. Coverage can include frontier providers and Qwen, relevant Microsoft/Azure releases, and networking/security vendors used by the team. Follow the configured source list if supplied.
