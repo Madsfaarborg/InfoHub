@@ -155,3 +155,15 @@ test('unattended releases hold vendor claims and reject a stale catalog', async 
     await rm(s.root, { recursive: true, force: true });
   }
 });
+
+test('local AI news passes digest and published catalog validation without changing older items', async () => {
+  const s = await setup();
+  try {
+    await publishNews(await s.put(digest()), true, s.dir);
+    const local: NewsItem = { ...item, eventKey: 'local-release', tags: ['local-ai', 'models-and-pricing'], primarySource: { ...item.primarySource, url: 'https://example.com/local-release' } };
+    const result = await publishNews(await s.put(digest([local])), true, s.dir);
+    assert.deepEqual(result.news.find(entry => entry.eventKey === 'local-release')?.tags, ['local-ai', 'models-and-pricing']);
+    assert.ok(result.news.some(entry => entry.eventKey === item.eventKey));
+    assert.deepEqual((await s.get()).news, result.news);
+  } finally { await rm(s.root, { recursive: true }); }
+});

@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { benchmarkMetricIds, categoryIds, imageWorkflowIds, type PublishedBundle } from "./types";
+import { benchmarkMetricIds, categoryIds, imageWorkflowIds, newsTags, type PublishedBundle } from "./types";
 
 const text = z.string().trim().min(1);
 const id = z.string().regex(/^[a-zA-Z0-9][a-zA-Z0-9._-]*$/, "Use a stable identifier without spaces");
@@ -62,7 +62,7 @@ export const modelVariantSchema = z.strictObject({
 });
 const benchmark = z.strictObject({ id, variantId: id, suite: text, version: text, score: z.number().finite(), unit: text, higherIsBetter: z.boolean(), costUsd: money, sampleSize: z.number().int().positive(), testedAt: date, sourceUrl: url, note: z.string() });
 const newsSource = z.strictObject({ url, publisher: text, publishedDate: date.nullable(), eventDate: date.nullable(), retrievedAt: date });
-const news = z.strictObject({ eventKey: id, title: text, summary: text, whyItMatters: text, suggestedAction: text, tags: z.array(z.enum(["models-and-pricing", "coding-tools", "networking", "cybersecurity", "microsoft-and-cloud", "work-practices", "creative-tools", "business-productivity"])).min(1), urgency: z.enum(["routine", "time-sensitive"]), confidence: z.enum(["confirmed", "vendor-claim"]), recommendationImpact: z.enum(["none", "review"]), primarySource: newsSource, additionalSources: z.array(newsSource), supersedesEventKey: id.nullable() });
+const news = z.strictObject({ eventKey: id, title: text, summary: text, whyItMatters: text, suggestedAction: text, tags: z.array(z.enum(newsTags)).min(1), urgency: z.enum(["routine", "time-sensitive"]), confidence: z.enum(["confirmed", "vendor-claim"]), recommendationImpact: z.enum(["none", "review"]), primarySource: newsSource, additionalSources: z.array(newsSource), supersedesEventKey: id.nullable() });
 
 export const catalogSchema: z.ZodType<PublishedBundle> = z.strictObject({
   schemaVersion: z.literal("1.0"), revision: id, generatedAt: date,
