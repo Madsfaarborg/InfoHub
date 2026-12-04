@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-03T06-00-31-819Z-406d9808",
-  "generatedAt": "2026-12-03T06:00:31.819Z",
+  "revision": "2026-12-04T06-01-33-695Z-28b9bd6f",
+  "generatedAt": "2026-12-04T06:01:33.696Z",
   "models": [
     {
       "observations": [
@@ -3856,6 +3856,132 @@
         "publishedDate": null,
         "eventDate": "2026-12-02",
         "retrievedAt": "2026-12-03T06:00:12.077Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "lmstudio.bionic-1-2-4.remote-runtime-connectors.2026-12-03",
+      "title": "LM Studio Bionic 1.2.4 adds remote runtime management and connectors",
+      "summary": "LM Studio released Bionic 1.2.4 on December 3 with remote model, runtime and local API server management over LM Link. It adds Gmail, Google Drive and Google Calendar connectors, plus local file and folder imports into remote projects. The release also includes oMLX, MLX and llama.cpp extension packs and fixes repeated inference-engine downloads at startup.",
+      "whyItMatters": "Teams using local models can evaluate managing a separate inference machine and connecting work tools from the Bionic app.",
+      "suggestedAction": "Review Bionic 1.2.4 and connector permissions, then test LM Link against an existing inference host before changing team workflows.",
+      "tags": [
+        "local-ai",
+        "business-productivity",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://lmstudio.ai/changelog/bionic-v1.2.4",
+        "publisher": "LM Studio",
+        "publishedDate": "2026-12-03",
+        "eventDate": "2026-12-03",
+        "retrievedAt": "2026-12-04T06:01:14.163Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.terraform-provider.beta.2026-12-03",
+      "title": "Anthropic launches a Terraform provider in beta",
+      "summary": "Anthropic launched its Terraform provider in beta on December 3 for Claude Platform organization and Managed Agents resources. Documented resources include workspaces, service accounts, federation configuration, agents, environments, vaults and skills. Setup requires Terraform 1.11 or later and the ant CLI. Managed Agents resources also require organization access to that service; resource definitions can change during beta.",
+      "whyItMatters": "Infrastructure teams can review and manage supported Claude resources through their existing plan-and-apply workflow.",
+      "suggestedAction": "Use the official anthropics/anthropic provider, commit the lock file and review a plan in a test organization before applying changes.",
+      "tags": [
+        "coding-tools",
+        "microsoft-and-cloud",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-03",
+        "retrievedAt": "2026-12-04T06:01:14.163Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-03",
+          "eventDate": "2026-12-03",
+          "retrievedAt": "2026-12-04T06:01:14.163Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "github.copilot.additional-connectors.preview.2026-12-03",
+      "title": "GitHub adds Azure DevOps, Cypress and 15 more Copilot connectors",
+      "summary": "GitHub added 17 Copilot connectors in public preview on December 3, including Azure DevOps, Cypress, Semgrep, Trello and CRM services. These are GitHub-verified MCP servers available across Copilot plans. Business and Enterprise administrators must enable Editor preview features; connector-specific MCP allowlists may need updating. Azure DevOps requires an Entra ID account, and Cypress requires its Cloud MCP integration.",
+      "whyItMatters": "Developers can bring work items, test failures and service context into an agent session without manually copying each artifact.",
+      "suggestedAction": "Check organization policies and service requirements, then connect one service through Copilot customization and test a narrowly scoped workflow.",
+      "tags": [
+        "coding-tools",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+        "publisher": "GitHub",
+        "publishedDate": "2026-12-03",
+        "eventDate": "2026-12-03",
+        "retrievedAt": "2026-12-04T06:01:14.163Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "github.copilot-code-review.dependency-scans.preview.2026-12-03",
+      "title": "Copilot code review previews dependency and license scans",
+      "summary": "Copilot code review now offers dependency vulnerability and license scans in public preview, off by default and using additional AI credits. Vulnerability checks cover added or updated packages against reviewed GitHub advisories and omit low-severity issues. License checks use a built-in allowed set rather than enterprise policy, and packages lacking license information are not flagged.",
+      "whyItMatters": "Teams can add dependency feedback to pull requests while keeping the documented coverage limits separate from policy enforcement.",
+      "suggestedAction": "Enable selected scans in repository or organization Copilot code-review settings, review credit usage and retain existing required security and license checks.",
+      "tags": [
+        "coding-tools",
+        "cybersecurity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "publisher": "GitHub",
+        "publishedDate": "2026-12-03",
+        "eventDate": "2026-12-03",
+        "retrievedAt": "2026-12-04T06:01:14.163Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "github.copilot.server-to-server-auth.ga.2026-12-03",
+      "title": "GitHub makes Copilot server-to-server authentication generally available",
+      "summary": "GitHub made Copilot server-to-server authentication generally available on December 3. Services and agents built with the Copilot SDK can use short-lived GitHub App installation tokens on behalf of an organization. Usage is attributed and billed to that organization, with its model policies, budgets and spending controls applying. Existing public-preview configurations require no changes.",
+      "whyItMatters": "Teams building unattended agents can use organization-managed app access instead of relying on a signed-in user’s credentials.",
+      "suggestedAction": "Review the SDK authentication setup, organization spending controls and app permissions before piloting an unattended service.",
+      "tags": [
+        "coding-tools",
+        "cybersecurity",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+        "publisher": "GitHub",
+        "publishedDate": "2026-12-03",
+        "eventDate": "2026-12-03",
+        "retrievedAt": "2026-12-04T06:01:14.163Z"
       },
       "additionalSources": [],
       "supersedesEventKey": null
