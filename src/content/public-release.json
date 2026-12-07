@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-04T06-01-33-695Z-28b9bd6f",
-  "generatedAt": "2026-12-04T06:01:33.696Z",
+  "revision": "2026-12-07T05-59-59-137Z-522dd916",
+  "generatedAt": "2026-12-07T05:59:59.138Z",
   "models": [
     {
       "observations": [
@@ -3984,6 +3984,154 @@
         "retrievedAt": "2026-12-04T06:01:14.163Z"
       },
       "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "nvidia.nemotron-3-5-bolt-e2b.bf16-release.2026-12-04",
+      "title": "NVIDIA releases Nemotron 3.5 Bolt E2B BF16 weights",
+      "summary": "NVIDIA published NVIDIA-Nemotron-3.5-Bolt-E2B-BF16 on December 4 under OpenMDW-1.1. Derived from Gemma-4-E2B-it, it has 5 billion total parameters, 2 billion effective parameters and text input/output with up to 64K context. The model card positions this full-precision checkpoint primarily for customization, post-training and evaluation rather than direct production inference.",
+      "whyItMatters": "Teams building local assistants gain a downloadable customization base with explicit licensing and deployment requirements to assess.",
+      "suggestedAction": "Review OpenMDW-1.1 and the documented Linux/NVIDIA runtime requirements, then evaluate the exact checkpoint before choosing a deployment format.",
+      "tags": [
+        "local-ai",
+        "models-and-pricing"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+        "publisher": "NVIDIA",
+        "publishedDate": "2026-12-04",
+        "eventDate": "2026-12-04",
+        "retrievedAt": "2026-12-07T05:59:40.987Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "ollama.v0-40-22-rc0.runtime-updates.2026-12-05",
+      "title": "Ollama prerelease updates Qwen4 effort controls and Metal inference",
+      "summary": "Ollama published v0.40.22-rc0 as a prerelease on December 5. Its changes restrict advertised Qwen4 reasoning choices to that model’s supported effort levels, update Inkling 2 Mini’s Metal implementation, persist inactive MLX conversation caches and adjust the image-token budget for EmbeddingGemma 2. These are runtime changes, not new model weights or a stable release.",
+      "whyItMatters": "Local-model users can test effort selection and cache behavior against the exact runtime before adopting it for regular agent work.",
+      "suggestedAction": "Test the release candidate separately with existing models and compare tool calls, memory use and session behavior before upgrading a shared runtime.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+        "publisher": "Ollama",
+        "publishedDate": "2026-12-05",
+        "eventDate": "2026-12-05",
+        "retrievedAt": "2026-12-07T05:59:40.987Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.inference-hooks.file-checks-beta.2026-12-04",
+      "title": "Claude Enterprise previews file checks before uploads are stored",
+      "summary": "Anthropic introduced file checks for Inference hooks in beta for eligible Claude Enterprise organizations on December 4. Covered uploads on claude.ai can be checked by the organization’s AI security server before storage or delivery to Claude. Checks send metadata and sensitivity labels; full file content is optional. Coverage exclusions, rollout settings and failure handling determine what is enforced.",
+      "whyItMatters": "Security teams can assess upload policy controls without assuming that every file path or Enterprise plan is covered.",
+      "suggestedAction": "Check eligibility and exclusions, review what data reaches the security server and test shadow mode, verdict timeouts and failure handling before enforcement.",
+      "tags": [
+        "cybersecurity",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-04",
+        "retrievedAt": "2026-12-07T05:59:40.987Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-04",
+          "eventDate": "2026-12-04",
+          "retrievedAt": "2026-12-07T05:59:40.987Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.gemini-4.durable-implicit-caching.2026-12-04",
+      "title": "Gemini 4 adds durable implicit caching with retention implications",
+      "summary": "Google announced durable implicit caching for Gemini 4 on December 4. Evicted prefixes may remain in encrypted SSD storage for up to 12 hours with no extra storage fee. Projects with an approved zero-data-retention exception remain RAM-only. In the Interactions API, store=false disables conversation storage but still permits implicit caching, including durable storage.",
+      "whyItMatters": "Teams need to assess cache retention separately from conversation-storage settings when handling customer data.",
+      "suggestedAction": "Review Gemini API data-retention requirements and project eligibility, then verify cache behavior and configuration before processing sensitive workloads.",
+      "tags": [
+        "models-and-pricing",
+        "cybersecurity",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/caching",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-04",
+        "retrievedAt": "2026-12-07T05:59:40.987Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "publisher": "Google",
+          "publishedDate": "2026-12-04",
+          "eventDate": "2026-12-04",
+          "retrievedAt": "2026-12-07T05:59:40.987Z"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/zdr",
+          "publisher": "Google",
+          "publishedDate": null,
+          "eventDate": "2026-12-04",
+          "retrievedAt": "2026-12-07T05:59:40.987Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "openai.organization-admin-settings.api.2026-12-04",
+      "title": "OpenAI adds organization settings to its Admin API",
+      "summary": "OpenAI’s December 4 API update lets administrators read and update organization profiles, control which optional service tiers projects may use, and manage creation of user-owned project API keys and service-account API keys. These operations require an Admin API key and are supported through the Admin API, OpenAI CLI, supported SDKs and the OpenAI Terraform provider.",
+      "whyItMatters": "Platform teams can automate organization-level API governance alongside existing infrastructure and access reviews.",
+      "suggestedAction": "Inventory current tier and key-creation policies, then review the Admin API operations and permissions before applying configuration changes.",
+      "tags": [
+        "coding-tools",
+        "cybersecurity",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://developers.openai.com/api/docs/changelog",
+        "publisher": "OpenAI",
+        "publishedDate": "2026-12-04",
+        "eventDate": "2026-12-04",
+        "retrievedAt": "2026-12-07T05:59:40.987Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://developers.openai.com/api/reference/resources/admin/subresources/organization",
+          "publisher": "OpenAI",
+          "publishedDate": null,
+          "eventDate": "2026-12-04",
+          "retrievedAt": "2026-12-07T05:59:40.987Z"
+        }
+      ],
       "supersedesEventKey": null
     }
   ]
