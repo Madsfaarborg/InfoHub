@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-07T05-59-59-137Z-522dd916",
-  "generatedAt": "2026-12-07T05:59:59.138Z",
+  "revision": "2026-12-07T07-01-10-402Z-9496d8b8",
+  "generatedAt": "2026-12-07T07:01:10.402Z",
   "models": [
     {
       "observations": [
@@ -2848,7 +2848,7 @@
         "currency": "USD",
         "verifiedAt": "2026-11-30",
         "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen",
-        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches. The free tier has separate limits and data-use terms."
+        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches. The free tier has separate limits and data-use terms. Google may retain evicted implicit prompt prefixes in encrypted, project-isolated SSD storage for up to 12 hours from creation, without a separate storage fee. Projects with an approved zero data retention exception use RAM-only implicit caching. Interactions API store=false disables server-side conversation storage but leaves implicit caching active."
       },
       "limits": {
         "contextTokens": 1048576,
@@ -2910,6 +2910,12 @@
           "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
           "kind": "benchmark",
           "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Google Gemini context cache retention",
+          "url": "https://aistudio.google.com/docs/caching#implicit-caching",
+          "kind": "provider",
+          "checkedAt": "2026-12-07"
         }
       ],
       "reviewedAt": "2026-11-27"
@@ -2998,7 +3004,7 @@
         "currency": "USD",
         "verifiedAt": "2026-11-30",
         "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-neon",
-        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches."
+        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches. Google may retain evicted implicit prompt prefixes in encrypted, project-isolated SSD storage for up to 12 hours from creation, without a separate storage fee. Projects with an approved zero data retention exception use RAM-only implicit caching. Interactions API store=false disables server-side conversation storage but leaves implicit caching active."
       },
       "limits": {
         "contextTokens": 1048576,
@@ -3060,6 +3066,12 @@
           "url": "https://artificialanalysis.ai/models/gemini-4-neon",
           "kind": "benchmark",
           "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Google Gemini context cache retention",
+          "url": "https://aistudio.google.com/docs/caching#implicit-caching",
+          "kind": "provider",
+          "checkedAt": "2026-12-07"
         }
       ],
       "reviewedAt": "2026-11-27"
@@ -3142,14 +3154,13 @@
       "description": "Google Gemini 4 Carbon for multimodal input and text output. Review output and data-handling requirements before use.",
       "toolUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon",
       "price": {
-        "input": 2,
-        "output": 10,
-        "cachedInput": 0.1,
+        "input": 4,
+        "output": 20,
+        "cachedInput": 0.2,
         "currency": "USD",
-        "verifiedAt": "2026-11-30",
-        "validUntil": "2026-12-01T00:00:00Z",
+        "verifiedAt": "2026-12-07",
         "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
-        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Introductory rates apply through November 30, 2026. From December 1, Standard rates are $4 input, $0.20 cached input, and $20 output per million. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches."
+        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Standard rates took effect on December 1, 2026. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches. Google may retain evicted implicit prompt prefixes in encrypted, project-isolated SSD storage for up to 12 hours from creation, without a separate storage fee. Projects with an approved zero data retention exception use RAM-only implicit caching. Interactions API store=false disables server-side conversation storage but leaves implicit caching active."
       },
       "limits": {
         "contextTokens": 1048576,
@@ -3204,13 +3215,19 @@
           "label": "Google pricing",
           "url": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
           "kind": "provider",
-          "checkedAt": "2026-11-30"
+          "checkedAt": "2026-12-07"
         },
         {
           "label": "Artificial Analysis model results",
           "url": "https://artificialanalysis.ai/models/gemini-4-carbon",
           "kind": "benchmark",
           "checkedAt": "2026-11-27"
+        },
+        {
+          "label": "Google Gemini context cache retention",
+          "url": "https://aistudio.google.com/docs/caching#implicit-caching",
+          "kind": "provider",
+          "checkedAt": "2026-12-07"
         }
       ],
       "reviewedAt": "2026-11-27"
