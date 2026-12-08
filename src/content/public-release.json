@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-07T07-01-10-402Z-9496d8b8",
-  "generatedAt": "2026-12-07T07:01:10.402Z",
+  "revision": "2026-12-08T06-05-25-130Z-b33ef502",
+  "generatedAt": "2026-12-08T06:05:25.131Z",
   "models": [
     {
       "observations": [
@@ -4147,6 +4147,83 @@
           "publishedDate": null,
           "eventDate": "2026-12-04",
           "retrievedAt": "2026-12-07T05:59:40.987Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "cohere.transcribe-2-and-nano.release.2026-12-07",
+      "title": "Cohere releases Transcribe 2 and Nano with Apache 2.0 weights",
+      "summary": "Cohere released Transcribe 2 and Transcribe 2 Nano on December 7, with 2B and 450M parameters respectively. Both offer downloadable Apache 2.0 weights and Audio Transcriptions API access, with word timestamps, automatic language detection and verbatim or cleaned transcripts. Fourteen languages are supported; Danish is not listed. They do not identify individual speakers or translate speech.",
+      "whyItMatters": "Meeting and media workflows can evaluate transcription with explicit language and speaker-labeling limits.",
+      "suggestedAction": "Try the Hugging Face demo or rate-limited Cohere API on supported-language recordings, then validate transcription quality and deployment requirements before adoption.",
+      "tags": [
+        "local-ai",
+        "business-productivity",
+        "creative-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://docs.cohere.com/changelog/transcribe-2",
+        "publisher": "Cohere",
+        "publishedDate": "2026-12-07",
+        "eventDate": "2026-12-07",
+        "retrievedAt": "2026-12-08T06:05:05.987Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://docs.cohere.com/v2/docs/transcribe",
+          "publisher": "Cohere",
+          "publishedDate": null,
+          "eventDate": "2026-12-07",
+          "retrievedAt": "2026-12-08T06:05:05.987Z"
+        },
+        {
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "publisher": "Cohere",
+          "publishedDate": null,
+          "eventDate": "2026-12-07",
+          "retrievedAt": "2026-12-08T06:05:05.987Z"
+        },
+        {
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+          "publisher": "Cohere",
+          "publishedDate": null,
+          "eventDate": "2026-12-07",
+          "retrievedAt": "2026-12-08T06:05:05.987Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "alibaba.happywan.video-api.release.2026-12-07",
+      "title": "Alibaba adds HappyWan reference video generation to Model Studio",
+      "summary": "Alibaba listed HappyWan in Model Studio’s December 7 releases. The standard happywan model supports text-to-video, frame-guided generation, multimodal references and video extension, with 480P, 720P or 1080P output up to 45 seconds. Its documented inputs include text, images, video and audio. Billing charges both input-video and generated-video seconds, with prices varying by region and output resolution.",
+      "whyItMatters": "Marketing teams can assess longer reference-guided video workflows while budgeting input footage and generated output separately.",
+      "suggestedAction": "Have the development team confirm Model Studio API access, regional processing and per-second pricing, then test a short campaign brief with approved reference assets.",
+      "tags": [
+        "creative-tools",
+        "models-and-pricing"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/happywan",
+        "publisher": "Alibaba Cloud",
+        "publishedDate": null,
+        "eventDate": "2026-12-07",
+        "retrievedAt": "2026-12-08T06:05:05.987Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+          "publisher": "Alibaba Cloud",
+          "publishedDate": "2026-12-07",
+          "eventDate": "2026-12-07",
+          "retrievedAt": "2026-12-08T06:05:05.987Z"
         }
       ],
       "supersedesEventKey": null
