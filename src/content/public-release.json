@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-08T06-05-25-130Z-b33ef502",
-  "generatedAt": "2026-12-08T06:05:25.131Z",
+  "revision": "2026-12-09T06-09-58-524Z-a939f7fe",
+  "generatedAt": "2026-12-09T06:09:58.524Z",
   "models": [
     {
       "observations": [
@@ -4226,6 +4226,154 @@
           "retrievedAt": "2026-12-08T06:05:05.987Z"
         }
       ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.nano-banana-3.ga.2026-12-08",
+      "title": "Google releases Nano Banana 3 with transparency, layers and 8K output",
+      "summary": "Google released gemini-nano-banana-3 as generally available on December 8 for paid-tier image generation and editing, with no free tier. New capabilities include transparent RGBA PNGs, three to six raster layers, object extraction, editable layered SVG output, masked edits and up to 8K images. Gemini Nano Banana 2.1 remains available with no announced shutdown date.",
+      "whyItMatters": "Marketing teams can evaluate reusable cutouts and layered campaign assets with fewer separate production steps.",
+      "suggestedAction": "Try the model in Google AI Studio or through the documented API, then check format, resolution-specific pricing and editable-output quality against a campaign brief.",
+      "tags": [
+        "creative-tools",
+        "models-and-pricing"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/image-generation",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-08",
+        "retrievedAt": "2026-12-09T06:09:39.281Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "publisher": "Google",
+          "publishedDate": "2026-12-08",
+          "eventDate": "2026-12-08",
+          "retrievedAt": "2026-12-09T06:09:39.281Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.lyria-realtime.retirement-announced.2026-12-08",
+      "title": "Google will shut down Lyria RealTime and the Live Music API on December 15",
+      "summary": "Google announced on December 8 that lyria-realtime-exp will shut down on December 15, 2026 in the Gemini API and Google AI Studio. The Live Music API and GenAI SDK live.music.connect methods retire with it. Requests will not reroute automatically, and there is no direct streaming replacement. Google identifies Lyria 3.5 and Lyria 3 Clip Preview for non-real-time generation.",
+      "whyItMatters": "Creative applications using live music generation need an explicit fallback before the documented shutdown.",
+      "suggestedAction": "Inventory Live Music API and live.music.connect calls, disable or replace affected workflows before December 15 and evaluate non-real-time alternatives separately.",
+      "tags": [
+        "creative-tools",
+        "coding-tools"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/deprecations",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-08",
+        "retrievedAt": "2026-12-09T06:09:39.281Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "publisher": "Google",
+          "publishedDate": "2026-12-08",
+          "eventDate": "2026-12-08",
+          "retrievedAt": "2026-12-09T06:09:39.281Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.centralized-management.ga-admin-key-scope.2026-12-08",
+      "title": "Claude Centralized Management leaves beta with scoped admin-key creation",
+      "summary": "Anthropic announced Centralized Management is out of beta on December 8. Enrolled parent organizations that include a Claude Enterprise organization can create Admin API keys at admin.claude.com covering all child organizations. Newly created keys from claude.ai and the Claude Console cover one organization. Existing keys retain their previous access, so creation location and existing scope need separate review.",
+      "whyItMatters": "Organizations managing multiple Claude environments need to choose the correct key scope for administration and reporting.",
+      "suggestedAction": "Review enrollment and existing key access, then create appropriately scoped keys through the documented administration surface for each integration.",
+      "tags": [
+        "cybersecurity",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/admin-api-keys",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-08",
+        "retrievedAt": "2026-12-09T06:09:39.281Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-08",
+          "eventDate": "2026-12-08",
+          "retrievedAt": "2026-12-09T06:09:39.281Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.managed-agents.workload-authorization-grants.beta.2026-12-08",
+      "title": "Claude Managed Agents previews workload authorization grants for MCP",
+      "summary": "Anthropic launched workload authorization grants in beta on December 8 for Managed Agents on the Claude API. With organization access approved and a compatible MCP server, an agent can call that server under its own identity without a stored secret. Hosted Managed Agents sessions are stateful and are not eligible for zero data retention or HIPAA.",
+      "whyItMatters": "Agent developers can assess workload identity for tool access while accounting for the service’s access and data-handling limits.",
+      "suggestedAction": "Request beta access, confirm MCP server support and review authorization scope and session-retention requirements before a limited pilot.",
+      "tags": [
+        "coding-tools",
+        "cybersecurity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-08",
+        "retrievedAt": "2026-12-09T06:09:39.281Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-08",
+          "eventDate": "2026-12-08",
+          "retrievedAt": "2026-12-09T06:09:39.281Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "microsoft.sharepoint.catalog-custom-properties.ga.2026-12-08",
+      "title": "SharePoint catalog management with custom properties reaches GA",
+      "summary": "Microsoft’s December 8 governance update makes catalog management with custom SharePoint properties generally available. Administrators can group sites using metadata, CSV uploads, property-bag values or Entra extension attributes and apply bulk actions, including content-discovery restrictions. The update places these controls within SharePoint Advanced Management, which is included with Microsoft 365 Copilot licensing.",
+      "whyItMatters": "MSP administrators can organize customer content estates and apply targeted discovery controls as part of Copilot readiness work.",
+      "suggestedAction": "Confirm licensing and administrative access, build a small site group from reviewed metadata and validate discovery restrictions before expanding bulk actions.",
+      "tags": [
+        "microsoft-and-cloud",
+        "business-productivity",
+        "cybersecurity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096",
+        "publisher": "Microsoft",
+        "publishedDate": "2026-12-08",
+        "eventDate": "2026-12-08",
+        "retrievedAt": "2026-12-09T06:09:39.281Z"
+      },
+      "additionalSources": [],
       "supersedesEventKey": null
     }
   ]
