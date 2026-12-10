@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-09T06-09-58-524Z-a939f7fe",
-  "generatedAt": "2026-12-09T06:09:58.524Z",
+  "revision": "2026-12-10T06-07-04-346Z-8b610656",
+  "generatedAt": "2026-12-10T06:07:04.346Z",
   "models": [
     {
       "observations": [
@@ -4372,6 +4372,130 @@
         "publishedDate": "2026-12-08",
         "eventDate": "2026-12-08",
         "retrievedAt": "2026-12-09T06:09:39.281Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.async-tools.messages-and-managed-agents.2026-12-09",
+      "title": "Claude adds asynchronous tools to Messages API and Managed Agents",
+      "summary": "Anthropic introduced asynchronous tools on December 9. On supported Messages API models, applications can report a tool as running, let Claude continue working, then deliver its result later. The application tracks work and declares a wait tool. Managed Agents also gains async tools in beta, enabled per session, with client handling changes required.",
+      "whyItMatters": "Coding and operations agents can remain responsive while tests, builds or external jobs run.",
+      "suggestedAction": "Update the SDK, check capabilities.async_tools.supported for the exact Claude API model and test an async loop with delayed results before deployment.",
+      "tags": [
+        "coding-tools",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-09",
+        "retrievedAt": "2026-12-10T06:06:45.601Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/managed-agents/async-tools",
+          "publisher": "Anthropic",
+          "publishedDate": null,
+          "eventDate": "2026-12-09",
+          "retrievedAt": "2026-12-10T06:06:45.601Z"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-09",
+          "eventDate": "2026-12-09",
+          "retrievedAt": "2026-12-10T06:06:45.601Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.managed-agents.custom-tool-permission-policies.2026-12-09",
+      "title": "Claude Managed Agents adds permission policies for custom tools",
+      "summary": "Anthropic added custom-tool permission policies to Managed Agents on December 9. The auto policy lets the server evaluate calls, while always_ask requires approval. Applications must enforce each evaluated outcome before executing a custom tool. Custom tools without a policy default to always_allow in the API, and responses now expose that value; ant needs updating before the next apply.",
+      "whyItMatters": "Teams can apply approval controls to their own agent tools, provided the client respects allowed, denied and pending outcomes.",
+      "suggestedAction": "Update ant and the SDK, set explicit policies and test that denied or pending custom-tool calls never execute.",
+      "tags": [
+        "coding-tools",
+        "cybersecurity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/managed-agents/permission-policies",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-09",
+        "retrievedAt": "2026-12-10T06:06:45.601Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-09",
+          "eventDate": "2026-12-09",
+          "retrievedAt": "2026-12-10T06:06:45.601Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.ip-allowlist.admin-api-beta.2026-12-09",
+      "title": "Anthropic previews IP-allowlist administration through its Admin API",
+      "summary": "Anthropic’s December 9 update adds beta Admin API operations to read and replace IP allowlists for Claude Console and Claude Enterprise organizations. Credentials and scopes depend on organization type. Writes replace the whole list and require its current version. The API cannot switch allowlist enforcement on or off; administrators do that in the existing settings interface.",
+      "whyItMatters": "Network and platform teams can integrate allowlist audits and address changes into their existing administration workflows.",
+      "suggestedAction": "Confirm credential scopes, read and retain the current ranges and version, then test a full-list update that preserves required access paths.",
+      "tags": [
+        "networking",
+        "cybersecurity",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/ip-allowlist-api",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-09",
+        "retrievedAt": "2026-12-10T06:06:45.601Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-09",
+          "eventDate": "2026-12-09",
+          "retrievedAt": "2026-12-10T06:06:45.601Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "huggingface.trl.v1-20-0.qwen-training-support.2026-12-09",
+      "title": "TRL 1.20.0 expands Qwen training support and vLLM compatibility",
+      "summary": "Hugging Face released TRL 1.20.0 on December 9. AsyncGRPO now supports tree-packed training for Qwen4 and Qwen3.8-Flash-Next indexed-attention models. The release adds vLLM 0.35.x compatibility and updates weight synchronization, including persistent buffers. Online trainers now honor conversational end-of-turn tokens, and assistant-only loss and tool handling support more checkpoint templates.",
+      "whyItMatters": "Teams adapting open models gain documented training and serving compatibility changes to evaluate in their existing environment.",
+      "suggestedAction": "Pin TRL and compatible dependencies, review the indexed-attention requirements and validate a small training run and weight-sync cycle on the target hardware.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://github.com/huggingface/trl/releases/tag/v1.20.0",
+        "publisher": "Hugging Face",
+        "publishedDate": "2026-12-09",
+        "eventDate": "2026-12-09",
+        "retrievedAt": "2026-12-10T06:06:45.601Z"
       },
       "additionalSources": [],
       "supersedesEventKey": null
