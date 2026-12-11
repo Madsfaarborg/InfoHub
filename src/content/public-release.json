@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-10T06-07-04-346Z-8b610656",
-  "generatedAt": "2026-12-10T06:07:04.346Z",
+  "revision": "2026-12-11T06-00-43-702Z-e287985b",
+  "generatedAt": "2026-12-11T06:00:43.703Z",
   "models": [
     {
       "observations": [
@@ -4496,6 +4496,98 @@
         "publishedDate": "2026-12-09",
         "eventDate": "2026-12-09",
         "retrievedAt": "2026-12-10T06:06:45.601Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.gemini-transcribe-1.recorded-and-live.release.2026-12-10",
+      "title": "Google releases Gemini Transcribe 1 for recorded and live audio",
+      "summary": "Google released gemini-transcribe-1 for recorded audio and gemini-transcribe-live-1 for streaming transcription. Recorded input supports up to eight hours, word timestamps and eight-speaker diarization for recordings up to 15 minutes. Live transcription accepts 8 kHz or 16 kHz audio across sessions up to ten minutes, without diarization or word timestamps. Both support custom vocabularies of up to 1,000 terms.",
+      "whyItMatters": "Consultants can evaluate meeting transcription and service-desk voice workflows using the appropriate recorded or streaming endpoint.",
+      "suggestedAction": "Test representative recordings and telephony audio; check language coverage and session limits before replacing an existing transcription service.",
+      "tags": [
+        "models-and-pricing",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/transcribe",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-10",
+        "retrievedAt": "2026-12-11T06:00:19.283Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aistudio.google.com/docs/live-api/live-transcribe",
+          "publisher": "Google",
+          "publishedDate": null,
+          "eventDate": "2026-12-10",
+          "retrievedAt": "2026-12-11T06:00:19.283Z"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "publisher": "Google",
+          "publishedDate": "2026-12-10",
+          "eventDate": "2026-12-10",
+          "retrievedAt": "2026-12-11T06:00:19.283Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.enterprise-project-tags.admin-api-beta.2026-12-10",
+      "title": "Claude Enterprise adds an Admin API beta for project cost tags",
+      "summary": "Anthropic added an Admin API beta for managing project tags in eligible Claude Enterprise organizations. Administrators can list tag keys, add permitted values and set tags on claude.ai projects from their own systems. Tags classify project usage and cost from the time they are applied; applying tags later does not retroactively classify earlier usage.",
+      "whyItMatters": "Operations and finance teams can connect project-level AI spending to team or cost-code reporting.",
+      "suggestedAction": "Check Enterprise eligibility, create appropriately scoped Admin API credentials and tag a pilot project before new work starts.",
+      "tags": [
+        "business-productivity",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/project-tags",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-10",
+        "retrievedAt": "2026-12-11T06:00:19.283Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-10",
+          "eventDate": "2026-12-10",
+          "retrievedAt": "2026-12-11T06:00:19.283Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "unsloth.v0-1-932-beta.remote-connections-background-tools.2026-12-10",
+      "title": "Unsloth beta adds remote connections and background tool tasks",
+      "summary": "Unsloth v0.1.932-beta adds Remote Unsloth connections, allowing Python, Terminal and other tools to run on another Unsloth machine over LAN or HTTPS. Long-running Python and Terminal calls can continue as background tasks with a stop control. The release also changes Qwen4 speculative decoding defaults: Auto uses two draft tokens, with three reserved for contexts of 8K or less.",
+      "whyItMatters": "Teams experimenting with local agents can separate the chat machine from tool execution and inspect longer-running tasks.",
+      "suggestedAction": "Trial the beta in an isolated setup; verify remote access controls and Qwen4 draft settings on the actual model and hardware.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.932-beta",
+        "publisher": "Unsloth",
+        "publishedDate": "2026-12-10",
+        "eventDate": "2026-12-10",
+        "retrievedAt": "2026-12-11T06:00:19.283Z"
       },
       "additionalSources": [],
       "supersedesEventKey": null
