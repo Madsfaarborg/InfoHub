@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-14T06-05-26-815Z-9dde51d6",
-  "generatedAt": "2026-12-14T06:05:26.815Z",
+  "revision": "2026-12-14T07-05-29-799Z-792c2e71",
+  "generatedAt": "2026-12-14T07:05:29.799Z",
   "models": [
     {
       "observations": [
@@ -2848,7 +2848,7 @@
         "currency": "USD",
         "verifiedAt": "2026-11-30",
         "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen",
-        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches. The free tier has separate limits and data-use terms. Google may retain evicted implicit prompt prefixes in encrypted, project-isolated SSD storage for up to 12 hours from creation, without a separate storage fee. Projects with an approved zero data retention exception use RAM-only implicit caching. Interactions API store=false disables server-side conversation storage but leaves implicit caching active."
+        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches. The free tier has separate limits and data-use terms. Google may retain evicted implicit prompt prefixes in encrypted, project-isolated SSD storage for up to 12 hours from creation, without a separate storage fee. Projects with an approved zero data retention exception use RAM-only implicit caching. Interactions API store=false disables server-side conversation storage but leaves implicit caching active. Starting January 12, 2027, eligible cache writes cost 1.25× the service tier’s input rate and have a default minimum 5-minute read-discount window. Reads remain 0.05×. Batch is excluded. On Interactions API, send cache_control.mode=off each turn to skip new writes while retaining eligible cached reads."
       },
       "limits": {
         "contextTokens": 1048576,
@@ -2916,6 +2916,12 @@
           "url": "https://aistudio.google.com/docs/caching#implicit-caching",
           "kind": "provider",
           "checkedAt": "2026-12-07"
+        },
+        {
+          "label": "Google January 2027 cache-write pricing",
+          "url": "https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes",
+          "kind": "provider",
+          "checkedAt": "2026-12-14"
         }
       ],
       "reviewedAt": "2026-11-27"
@@ -3004,7 +3010,7 @@
         "currency": "USD",
         "verifiedAt": "2026-11-30",
         "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-neon",
-        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches. Google may retain evicted implicit prompt prefixes in encrypted, project-isolated SSD storage for up to 12 hours from creation, without a separate storage fee. Projects with an approved zero data retention exception use RAM-only implicit caching. Interactions API store=false disables server-side conversation storage but leaves implicit caching active."
+        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches. Google may retain evicted implicit prompt prefixes in encrypted, project-isolated SSD storage for up to 12 hours from creation, without a separate storage fee. Projects with an approved zero data retention exception use RAM-only implicit caching. Interactions API store=false disables server-side conversation storage but leaves implicit caching active. Starting January 12, 2027, eligible cache writes cost 1.25× the service tier’s input rate and have a default minimum 5-minute read-discount window. Reads remain 0.05×. Batch is excluded. On Interactions API, send cache_control.mode=off each turn to skip new writes while retaining eligible cached reads."
       },
       "limits": {
         "contextTokens": 1048576,
@@ -3072,6 +3078,12 @@
           "url": "https://aistudio.google.com/docs/caching#implicit-caching",
           "kind": "provider",
           "checkedAt": "2026-12-07"
+        },
+        {
+          "label": "Google January 2027 cache-write pricing",
+          "url": "https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes",
+          "kind": "provider",
+          "checkedAt": "2026-12-14"
         }
       ],
       "reviewedAt": "2026-11-27"
@@ -3160,7 +3172,7 @@
         "currency": "USD",
         "verifiedAt": "2026-12-07",
         "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
-        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Standard rates took effect on December 1, 2026. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches. Google may retain evicted implicit prompt prefixes in encrypted, project-isolated SSD storage for up to 12 hours from creation, without a separate storage fee. Projects with an approved zero data retention exception use RAM-only implicit caching. Interactions API store=false disables server-side conversation storage but leaves implicit caching active."
+        "note": "Standard paid Gemini Developer API rates in USD per million tokens. Output includes thinking tokens. Cached input uses implicit caching. Standard rates took effect on December 1, 2026. Google Search grounding has a shared allowance of 5,000 queries per month across Gemini 3 and newer models, then costs $14 per 1,000 queries subject to the published daily cap. One model request can trigger multiple billed searches. Google may retain evicted implicit prompt prefixes in encrypted, project-isolated SSD storage for up to 12 hours from creation, without a separate storage fee. Projects with an approved zero data retention exception use RAM-only implicit caching. Interactions API store=false disables server-side conversation storage but leaves implicit caching active. Starting January 12, 2027, eligible cache writes cost 1.25× the service tier’s input rate and have a default minimum 5-minute read-discount window. Reads remain 0.05×. Batch is excluded. On Interactions API, send cache_control.mode=off each turn to skip new writes while retaining eligible cached reads."
       },
       "limits": {
         "contextTokens": 1048576,
@@ -3228,9 +3240,160 @@
           "url": "https://aistudio.google.com/docs/caching#implicit-caching",
           "kind": "provider",
           "checkedAt": "2026-12-07"
+        },
+        {
+          "label": "Google January 2027 cache-write pricing",
+          "url": "https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes",
+          "kind": "provider",
+          "checkedAt": "2026-12-14"
         }
       ],
       "reviewedAt": "2026-11-27"
+    },
+    {
+      "observations": [
+        {
+          "tasks": [
+            "coding"
+          ],
+          "kind": "Independent evaluation",
+          "summary": "In Artificial Analysis Codex runs, GPT-6.3 Astra at high effort scored 44 on FrontierCode-AA 2.0 and 67 on Terminal-Bench 4.1. At xhigh, the corresponding scores were 43 and 66.",
+          "scope": "Coding Agent Index v2.1, using the Codex harness. Exact run date and uncertainty for this comparison were not reported in the results table. Applies to the tested runner and tasks.",
+          "label": "Artificial Analysis Codex evaluation",
+          "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/codex-vs-kimi-code-cli",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "id": "astra-6-3-high",
+      "name": "GPT-6.3 Astra",
+      "developer": "OpenAI",
+      "provider": "OpenAI Responses API",
+      "modelId": "gpt-6.3-astra",
+      "tier": "deep",
+      "deployment": "hosted",
+      "availability": "available",
+      "setting": {
+        "label": "High",
+        "parameters": {
+          "reasoning.effort": "high"
+        },
+        "note": "Fixed reasoning effort. Persistent reasoning is a separate Responses API beta that leaves the effort unset."
+      },
+      "description": "OpenAI’s December 11 release supports direct audio input and a video understanding tool in Responses. The fixed high-effort profile is available for evaluation.",
+      "toolUrl": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cachedInput": 0.4,
+        "currency": "USD",
+        "verifiedAt": "2026-12-14",
+        "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "note": "Standard OpenAI API USD per million text tokens through 272K input tokens. Output includes billed reasoning. Cache writes cost $10 for 30 minutes or $20 for 12 hours per million. Above 272K, the entire request uses $16 input, $0.80 cached input, and $60 output, with $20 or $40 cache writes. Audio and tool charges are separate."
+      },
+      "limits": {
+        "contextTokens": 1050000,
+        "maxOutputTokens": 128000
+      },
+      "guidance": {},
+      "sources": [
+        {
+          "label": "OpenAI model, effort settings, and prices",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+          "kind": "provider",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "label": "OpenAI persistent reasoning beta",
+          "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+          "kind": "provider",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "label": "Artificial Analysis same-harness Codex results",
+          "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/codex-vs-kimi-code-cli",
+          "kind": "benchmark",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "observations": [
+        {
+          "tasks": [
+            "images"
+          ],
+          "kind": "Provider guidance",
+          "summary": "Google documents binary-mask edits intended to preserve pixels outside the edit region, and a separate layered SVG mode with editable text.",
+          "scope": "Provider-documented Gemini Developer API features. The masked edit uses the v1beta endpoint. Asset fidelity was not tested by the InfoHub team.",
+          "label": "Google Nano Banana 3 model documentation",
+          "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "id": "nano-banana-3",
+      "name": "Nano Banana 3",
+      "developer": "Google",
+      "provider": "Gemini Developer API",
+      "modelId": "gemini-nano-banana-3",
+      "tier": "balanced",
+      "deployment": "hosted",
+      "availability": "available",
+      "setting": {
+        "label": "2K masked edit",
+        "parameters": {
+          "response_format.type": "image",
+          "response_format.mime_type": "image/png",
+          "response_format.image_size": "2K"
+        },
+        "note": "Use the v1beta Interactions API with a base image and matching binary PNG mask marked through image metadata. The white region identifies the area to edit."
+      },
+      "description": "Google documents hard-mask edits, transparent PNGs, and layered SVG with live text. The paid API supports output from 1K through 8K.",
+      "toolUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3",
+      "price": {
+        "input": null,
+        "output": null,
+        "cachedInput": null,
+        "currency": "USD",
+        "verifiedAt": "2026-12-14",
+        "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-nano-banana-3",
+        "note": "Paid Gemini Developer API Standard rates in USD per image output: approximately $0.0336 at 1K, $0.0504 at 2K, $0.113 at 4K, and $0.3402 at 8K. Text, image, and video input is $1.50 per million tokens. Text and thinking output is $7.50 per million tokens. Grounding and additional outputs can add charges."
+      },
+      "image": {
+        "workflows": {
+          "edits": {
+            "bestFor": "Editing a defined part of an approved image with a binary mask.",
+            "example": "Update one text-free area of a campaign visual while preserving the original logo and device.",
+            "limitation": "Check the exported image against the source for pixel continuity, brand colors, and product details.",
+            "stepUp": "Use manual retouching when pixel preservation or brand fidelity is required and the generated edit fails review."
+          }
+        },
+        "outputUsd": 0.0504,
+        "priceBasis": "per 2K image output",
+        "brief": "Change the background color inside the supplied mask to warm gray. Keep the product and logo unchanged."
+      },
+      "guidance": {},
+      "sources": [
+        {
+          "label": "Google model and output controls",
+          "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+          "kind": "provider",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "label": "Google hard-mask API example",
+          "url": "https://aistudio.google.com/docs/image-generation#hard-mask-editing",
+          "kind": "provider",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "label": "Google Gemini Developer API prices",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-nano-banana-3",
+          "kind": "provider",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "reviewedAt": "2026-12-14"
     }
   ],
   "benchmarks": [],
