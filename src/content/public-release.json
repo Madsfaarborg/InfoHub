@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-11T06-00-43-702Z-e287985b",
-  "generatedAt": "2026-12-11T06:00:43.703Z",
+  "revision": "2026-12-14T06-05-26-815Z-9dde51d6",
+  "generatedAt": "2026-12-14T06:05:26.815Z",
   "models": [
     {
       "observations": [
@@ -4081,45 +4081,6 @@
       "supersedesEventKey": null
     },
     {
-      "eventKey": "google.gemini-4.durable-implicit-caching.2026-12-04",
-      "title": "Gemini 4 adds durable implicit caching with retention implications",
-      "summary": "Google announced durable implicit caching for Gemini 4 on December 4. Evicted prefixes may remain in encrypted SSD storage for up to 12 hours with no extra storage fee. Projects with an approved zero-data-retention exception remain RAM-only. In the Interactions API, store=false disables conversation storage but still permits implicit caching, including durable storage.",
-      "whyItMatters": "Teams need to assess cache retention separately from conversation-storage settings when handling customer data.",
-      "suggestedAction": "Review Gemini API data-retention requirements and project eligibility, then verify cache behavior and configuration before processing sensitive workloads.",
-      "tags": [
-        "models-and-pricing",
-        "cybersecurity",
-        "coding-tools"
-      ],
-      "urgency": "routine",
-      "confidence": "confirmed",
-      "recommendationImpact": "review",
-      "primarySource": {
-        "url": "https://aistudio.google.com/docs/caching",
-        "publisher": "Google",
-        "publishedDate": null,
-        "eventDate": "2026-12-04",
-        "retrievedAt": "2026-12-07T05:59:40.987Z"
-      },
-      "additionalSources": [
-        {
-          "url": "https://aistudio.google.com/docs/changelog",
-          "publisher": "Google",
-          "publishedDate": "2026-12-04",
-          "eventDate": "2026-12-04",
-          "retrievedAt": "2026-12-07T05:59:40.987Z"
-        },
-        {
-          "url": "https://aistudio.google.com/docs/zdr",
-          "publisher": "Google",
-          "publishedDate": null,
-          "eventDate": "2026-12-04",
-          "retrievedAt": "2026-12-07T05:59:40.987Z"
-        }
-      ],
-      "supersedesEventKey": null
-    },
-    {
       "eventKey": "openai.organization-admin-settings.api.2026-12-04",
       "title": "OpenAI adds organization settings to its Admin API",
       "summary": "OpenAI’s December 4 API update lets administrators read and update organization profiles, control which optional service tiers projects may use, and manage creation of user-owned project API keys and service-account API keys. These operations require an Admin API key and are supported through the Admin API, OpenAI CLI, supported SDKs and the OpenAI Terraform provider.",
@@ -4588,6 +4549,129 @@
         "publishedDate": "2026-12-10",
         "eventDate": "2026-12-10",
         "retrievedAt": "2026-12-11T06:00:19.283Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "openai.gpt-6-3-astra.api-and-persistent-reasoning.2026-12-11",
+      "title": "GPT-6.3 Astra reaches the API with a persistent-reasoning beta",
+      "summary": "OpenAI released gpt-6.3-astra in the Responses API and Chat Completions. Responses adds direct audio input, a video-understanding tool and a persistent-reasoning beta with up to 24 hours per turn. Persistent mode requires the hosted clock tool and no fixed reasoning effort. Standard short-context text pricing is $8 input and $40 output per million tokens; long-context and cache-write rates differ.",
+      "whyItMatters": "Engineering teams can evaluate longer coding and research workflows while budgeting for the exact API configuration.",
+      "suggestedAction": "Pilot a bounded task with tool permissions and spending controls; check context-dependent rates before adopting Astra or persistent reasoning.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "publisher": "OpenAI",
+        "publishedDate": null,
+        "eventDate": "2026-12-11",
+        "retrievedAt": "2026-12-14T06:05:05.004Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+          "publisher": "OpenAI",
+          "publishedDate": null,
+          "eventDate": "2026-12-11",
+          "retrievedAt": "2026-12-14T06:05:05.004Z"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-12-11",
+          "eventDate": "2026-12-11",
+          "retrievedAt": "2026-12-14T06:05:05.004Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.gemini-4.cache-write-pricing-announced.2026-12-11",
+      "title": "Gemini 4 cache writes become chargeable on January 12",
+      "summary": "Google announced Gemini 4 caching changes effective January 12, 2027. Cache writes currently have no surcharge; eligible writes will cost 1.25 times the service tier’s base input rate, with a default minimum five-minute cache lifetime. Reads retain their 95% discount. Requests can opt out of new writes. Batch jobs are excluded for now, and Gemini 3 and earlier are unaffected.",
+      "whyItMatters": "Single-use prompts and repeated-prefix agent workloads will need different cost assumptions for Gemini 4.",
+      "suggestedAction": "Review prefix reuse and prepare request-level cache-write opt-outs where caching provides little benefit before January 12.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/caching",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-11",
+        "retrievedAt": "2026-12-14T06:05:05.004Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "publisher": "Google",
+          "publishedDate": "2026-12-11",
+          "eventDate": "2026-12-11",
+          "retrievedAt": "2026-12-14T06:05:05.004Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.compliance-api.new-project-deletion.2026-12-11",
+      "title": "Claude Compliance API adds deletion for the new projects experience",
+      "summary": "Anthropic extended the Compliance API to delete projects and attachments in Claude’s new projects experience. Project deletion stops running sessions and removes project content, but some sessions, scheduled tasks, published artifacts or local files can remain. Administrators should export required sessions, attachments and relevant owner chats first, then inspect the documented residual-content limits instead of assuming deletion removes every copy.",
+      "whyItMatters": "Enterprise administrators need an accurate deletion runbook for AI work that spans projects, remote sessions and exported artifacts.",
+      "suggestedAction": "Check Compliance API access and update retention procedures to export required records and separately verify remaining tasks, sessions and file copies.",
+      "tags": [
+        "cybersecurity",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/compliance-content-data",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-11",
+        "retrievedAt": "2026-12-14T06:05:05.004Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-11",
+          "eventDate": "2026-12-11",
+          "retrievedAt": "2026-12-14T06:05:05.004Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "unsloth.v0-1-934-beta.qwen-training-fixes-and-monitor.2026-12-12",
+      "title": "Unsloth beta adds runtime monitoring and Qwen training fixes",
+      "summary": "Unsloth v0.1.934-beta introduces a Monitor page showing token throughput, CPU, GPU, memory and recent requests. Its release notes document loading fixes for Qwen4-35B-A3B UD-Q4_K_XL training on two Kaggle T4 GPUs using automatic layer offload, plus direct streaming of merged LoRA weights into split GGUF files. These are configuration-specific changes, not guarantees that models fit ordinary laptops.",
+      "whyItMatters": "Local-model teams gain visibility into resource use and a concrete training configuration to test.",
+      "suggestedAction": "Trial the beta separately from production, restart after upgrading if inference slows, and validate the exact model, quantization and hardware before training.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta",
+        "publisher": "Unsloth",
+        "publishedDate": "2026-12-12",
+        "eventDate": "2026-12-12",
+        "retrievedAt": "2026-12-14T06:05:05.004Z"
       },
       "additionalSources": [],
       "supersedesEventKey": null
