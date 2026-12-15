@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-14T07-05-29-799Z-792c2e71",
-  "generatedAt": "2026-12-14T07:05:29.799Z",
+  "revision": "2026-12-15T06-00-09-313Z-e2882a47",
+  "generatedAt": "2026-12-15T06:00:09.315Z",
   "models": [
     {
       "observations": [
@@ -4837,6 +4837,145 @@
         "retrievedAt": "2026-12-14T06:05:05.004Z"
       },
       "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "deepseek.v4-1-flash-1214.release-and-workers-alias.2026-12-14",
+      "title": "DeepSeek updates Flash; Workers AI schedules an automatic alias change",
+      "summary": "DeepSeek released V4.1-Flash-1214 across its web app, mobile app and API; the deepseek-flash API alias now selects the update. Cloudflare also offers @cf/deepseek-ai/deepseek-v4.1-flash-1214 on Workers AI, requiring a Workers Paid plan or prepaid AI Gateway credits. On December 28, Cloudflare will automatically redirect requests using its 1017 model identifier to 1214.",
+      "whyItMatters": "Teams using an older Flash identifier need to regression-test agent behavior before an automatic model change.",
+      "suggestedAction": "Test representative tool workflows on 1214 and review Cloudflare deployments using the 1017 identifier before December 28.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://api-docs.deepseek.com/updates/",
+        "publisher": "DeepSeek",
+        "publishedDate": "2026-12-14",
+        "eventDate": "2026-12-14",
+        "retrievedAt": "2026-12-15T05:59:47.081Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/",
+          "publisher": "Cloudflare",
+          "publishedDate": "2026-12-14",
+          "eventDate": "2026-12-14",
+          "retrievedAt": "2026-12-15T05:59:47.081Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.plugins-api.ga-content-scan-values.2026-12-14",
+      "title": "Claude Enterprise Plugins API leaves beta with response-value changes",
+      "summary": "Anthropic made the Plugins API generally available for Claude Enterprise organizations. Requests without the beta header must include anthropic-version and receive underscore-separated content_scan.reason values, such as credential_exposure. Older SDK or ant CLI releases sending the beta header retain hyphenated values. The API requires Enterprise Admin credentials and is unavailable to Claude Console organizations or organizations with HIPAA readiness enabled.",
+      "whyItMatters": "Plugin publishing and security-review pipelines may misclassify scan results after an SDK or CLI upgrade.",
+      "suggestedAction": "Check API eligibility and credential scopes, then test code comparing content_scan.reason values before removing the beta header or upgrading clients.",
+      "tags": [
+        "coding-tools",
+        "cybersecurity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/plugins-api",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-14",
+        "retrievedAt": "2026-12-15T05:59:47.081Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-14",
+          "eventDate": "2026-12-14",
+          "retrievedAt": "2026-12-15T05:59:47.081Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "ollama.v0-40-23-rc0.local-runtime-support.2026-12-14",
+      "title": "Ollama prerelease adds model support and Qwen Metal kernels",
+      "summary": "Ollama v0.40.23-rc0 is a prerelease adding Inkling 2 Small and Nemotron Bolt support. It also introduces Qwen mixture-of-experts and sparse-attention Metal kernels, changes how Qwen4 and Qwen3.8 Flash Next data is staged from host files, and surfaces failed llama-server streams. These release notes establish runtime changes, without confirming speed or memory fit on a particular workstation.",
+      "whyItMatters": "Local-model users gain a specific runtime candidate for compatibility and failure-handling tests on Apple Silicon and other supported systems.",
+      "suggestedAction": "Test the release candidate separately from the stable runtime with the exact model and quantization; measure memory use and tool behavior before adopting it.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+        "publisher": "Ollama",
+        "publishedDate": "2026-12-14",
+        "eventDate": "2026-12-14",
+        "retrievedAt": "2026-12-15T05:59:47.081Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "microsoft.foundry.copilot-app-plugin.ga.2026-12-14",
+      "title": "Microsoft Foundry plugin becomes generally available in the Copilot app",
+      "summary": "Microsoft’s Foundry plugin is generally available in the GitHub Copilot app, bringing project resources, agent configuration, testing and deployment into a side panel. A customizable scenario gallery requires plugin version 1.0.18 or later. Hosted agents support local inspection; prompt agents using the Microsoft Copilot harness remain in preview and are tested after deployment in the Foundry portal.",
+      "whyItMatters": "Azure delivery teams can prototype helpdesk and developer agents within their existing coding workflow.",
+      "suggestedAction": "Install or update microsoft-foundry in the GitHub Copilot app, connect an authorized Foundry project and trial a scenario template before deployment.",
+      "tags": [
+        "microsoft-and-cloud",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app/",
+        "publisher": "Microsoft",
+        "publishedDate": "2026-12-14",
+        "eventDate": "2026-12-14",
+        "retrievedAt": "2026-12-15T05:59:47.081Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "grok.api.ramp-limits-announced.2026-12-14",
+      "title": "Grok documents ramp limits that can throttle sudden workload growth",
+      "summary": "Grok’s API release notes now flag ramp limits: a sudden increase in model usage can trigger HTTP 429 even below a team’s ordinary request and token limits. These responses carry the slow_down code and a retry-after header. The documentation recommends gradual traffic increases and spreading scheduled jobs; Batch API workloads are exempt from ramp limits.",
+      "whyItMatters": "Operations teams need to distinguish traffic-growth throttling from exhausted quotas when launching or moving AI workloads.",
+      "suggestedAction": "Honor retry-after, log the error code and stage workload rollouts gradually; consider Batch for jobs that do not need immediate results.",
+      "tags": [
+        "microsoft-and-cloud",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://docs.grok.com/developers/rate-limits",
+        "publisher": "Grok",
+        "publishedDate": null,
+        "eventDate": "2026-12-14",
+        "retrievedAt": "2026-12-15T05:59:47.081Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://docs.grok.com/developers/release-notes",
+          "publisher": "Grok",
+          "publishedDate": "2026-12-14",
+          "eventDate": "2026-12-14",
+          "retrievedAt": "2026-12-15T05:59:47.081Z"
+        }
+      ],
       "supersedesEventKey": null
     }
   ]
