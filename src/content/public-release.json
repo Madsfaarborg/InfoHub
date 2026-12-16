@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-15T06-00-09-313Z-e2882a47",
-  "generatedAt": "2026-12-15T06:00:09.315Z",
+  "revision": "2026-12-16T06-06-22-849Z-6fbc4c21",
+  "generatedAt": "2026-12-16T06:06:22.850Z",
   "models": [
     {
       "observations": [
@@ -4976,6 +4976,192 @@
           "retrievedAt": "2026-12-15T05:59:47.081Z"
         }
       ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.terraform-provider.v0-2-0.breaking-schema.2026-12-15",
+      "title": "Anthropic Terraform provider 0.2.0 requires configuration migration",
+      "summary": "Anthropic’s Terraform provider 0.2.0 changes several string settings into objects, including model effort and permission policies. Existing assignments can fail validation, while comparisons against old string values may silently evaluate differently and change resource counts. State migrates automatically, but the changelog warns there is no return to 0.1.0 after applying with the new provider.",
+      "whyItMatters": "Infrastructure teams could unintentionally destroy or recreate managed resources if configuration expressions are not migrated with the provider.",
+      "suggestedAction": "Keep a state backup, migrate assignments and expressions, and inspect the first plan before applying the upgrade.",
+      "tags": [
+        "coding-tools",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://github.com/anthropics/terraform-provider-anthropic/blob/main/CHANGELOG.md",
+        "publisher": "Anthropic",
+        "publishedDate": "2026-12-15",
+        "eventDate": "2026-12-15",
+        "retrievedAt": "2026-12-16T06:05:22.127Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-15",
+          "eventDate": "2026-12-15",
+          "retrievedAt": "2026-12-16T06:05:22.127Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.managed-agents.limited-sandbox-api-restrictions.2026-12-15",
+      "title": "Claude expands API restrictions for limited Managed Agents sandboxes",
+      "summary": "Anthropic reports expanding rejection of Claude API calls made from Managed Agents cloud sandboxes with limited networking. A valid key from another organization can fail even when api.anthropic.com is allowlisted; some administrative calls are restricted regardless of the key’s organization. Enforcement reaches sandboxes in stages, so a call that works today may still require migration.",
+      "whyItMatters": "Agent scripts that manage sessions or call a second Claude organization can fail during the rollout.",
+      "suggestedAction": "Inventory affected sandbox API calls and move them into the application or another documented execution path; use Anthropic’s call-specific migration guidance.",
+      "tags": [
+        "coding-tools",
+        "cybersecurity"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-15",
+        "retrievedAt": "2026-12-16T06:05:22.127Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-15",
+          "eventDate": "2026-12-15",
+          "retrievedAt": "2026-12-16T06:05:22.127Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.gemini-decision-2.decisions-api.release.2026-12-15",
+      "title": "Gemini Decision 2 adds multimodal judgments for application routing",
+      "summary": "Google released gemini-decision-2 alongside Decision 1 on the v1beta Decisions API. It evaluates text, PDFs, audio, images and video and returns typed judgments with probabilities instead of generated text; output-token usage is zero. Migration requires recalibrating decision thresholds: yes/no probabilities now span the full zero-to-one range, and score confidence uses a different interpretation.",
+      "whyItMatters": "Teams can evaluate structured classification and escalation workflows without parsing a generated answer.",
+      "suggestedAction": "Test labeled examples and retune thresholds for each question type before using Decision 2 to route tickets or automate decisions.",
+      "tags": [
+        "models-and-pricing",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/decisions-api",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-15",
+        "retrievedAt": "2026-12-16T06:05:22.127Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "publisher": "Google",
+          "publishedDate": "2026-12-15",
+          "eventDate": "2026-12-15",
+          "retrievedAt": "2026-12-16T06:05:22.127Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.lyria-4.ga-and-realtime-shutdown.2026-12-15",
+      "title": "Lyria 4 launches as Lyria RealTime shuts down",
+      "summary": "Google made lyria-4 generally available on the paid Gemini API tier at $0.10 per request, including each edit. It produces 48 kHz stereo songs of roughly 45 seconds to five minutes, supports instrumental references and iterative stem or section edits, and requires API version v1beta. Lyria RealTime and the Live Music API shut down December 15 without automatic rerouting.",
+      "whyItMatters": "Marketing developers gain editable full-length music generation, while existing real-time integrations require a replacement workflow.",
+      "suggestedAction": "Check any RealTime integration immediately; evaluate Lyria 4 through v1beta for non-real-time campaign audio and budget separately for each edit.",
+      "tags": [
+        "creative-tools",
+        "models-and-pricing"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/music-generation",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-15",
+        "retrievedAt": "2026-12-16T06:05:22.127Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "publisher": "Google",
+          "publishedDate": "2026-12-15",
+          "eventDate": "2026-12-15",
+          "retrievedAt": "2026-12-16T06:05:22.127Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.api-tracing.google-cloud-chat-mcp.2026-12-15",
+      "title": "Claude expands API tracing to Google Cloud, chat completions and MCP",
+      "summary": "Anthropic added API tracing for Claude Models on Google Cloud under its Anthropic-managed offering, configured with the claude.admin role. Coverage now includes the OpenAI-compatible chat-completions endpoint and requests or notifications sent to MCP servers. Full-content destinations can receive chat prompts and responses, so observability access and retention settings need review alongside the expanded tracing coverage.",
+      "whyItMatters": "Operations teams can trace more agent workflows and must account for customer content entering observability systems.",
+      "suggestedAction": "Review destination content modes and retention, then validate chat-completions and MCP traces using non-sensitive test requests.",
+      "tags": [
+        "microsoft-and-cloud",
+        "cybersecurity",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-15",
+        "retrievedAt": "2026-12-16T06:05:22.127Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/api/opentelemetry/spans",
+          "publisher": "Anthropic",
+          "publishedDate": null,
+          "eventDate": "2026-12-15",
+          "retrievedAt": "2026-12-16T06:05:22.127Z"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-15",
+          "eventDate": "2026-12-15",
+          "retrievedAt": "2026-12-16T06:05:22.127Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "unsloth.v0-1-935-beta.deepseek-offloading-and-assistants.2026-12-15",
+      "title": "Unsloth beta adds DeepSeek Flash support and reusable assistants",
+      "summary": "Unsloth v0.1.935-beta adds support for DeepSeek-V4.1-Flash-1214 with automatic mixture-of-experts and Engram offloading. It also introduces reusable assistants with preferred models, GGUF tool-loop parity in its MLX path, and resumable Xet downloads. The release includes Windows CUDA memory-reservation changes intended to avoid WDDM spill; model fit and throughput still require testing on the target machine.",
+      "whyItMatters": "Local-agent teams gain new runtime and workflow features to evaluate on their existing workstations.",
+      "suggestedAction": "Trial the beta separately, verify the exact checkpoint and quantization, and measure RAM, VRAM and disk use before attempting local DeepSeek deployment.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta",
+        "publisher": "Unsloth",
+        "publishedDate": "2026-12-15",
+        "eventDate": "2026-12-15",
+        "retrievedAt": "2026-12-16T06:05:57.850Z"
+      },
+      "additionalSources": [],
       "supersedesEventKey": null
     }
   ]
