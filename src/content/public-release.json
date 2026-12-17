@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-16T06-06-22-849Z-6fbc4c21",
-  "generatedAt": "2026-12-16T06:06:22.850Z",
+  "revision": "2026-12-17T06-02-18-343Z-66ddb957",
+  "generatedAt": "2026-12-17T06:02:18.344Z",
   "models": [
     {
       "observations": [
@@ -5162,6 +5162,130 @@
         "retrievedAt": "2026-12-16T06:05:57.850Z"
       },
       "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.gemini-live-1-and-duplex.live-interactions.2026-12-16",
+      "title": "Google releases Gemini Live 1 and Live Duplex 1",
+      "summary": "Google released gemini-live-1 as generally available and gemini-live-duplex-1 on v1beta, both on Free and Paid tiers. The new Live Interactions API supports WebRTC and WebSockets with short-lived, interaction-scoped credentials. Its endpoints and SDK helpers remain v1beta, and sessions require store=false. Duplex supports overlapping audiovisual conversation but has concurrent-session caps and is not intended for always-on applications.",
+      "whyItMatters": "Teams can evaluate voice support and live-screen assistance while keeping long-lived API keys off client devices.",
+      "suggestedAction": "Prototype with backend-issued ephemeral tokens; check tier limits and session behavior before selecting the GA model or Duplex.",
+      "tags": [
+        "models-and-pricing",
+        "business-productivity",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/live-api/live-interactions",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-16",
+        "retrievedAt": "2026-12-17T06:01:57.952Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "publisher": "Google",
+          "publishedDate": "2026-12-16",
+          "eventDate": "2026-12-16",
+          "retrievedAt": "2026-12-17T06:01:57.952Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.opentelemetry-export.ga-field-migration.2026-12-16",
+      "title": "Claude OpenTelemetry export leaves beta with API field changes",
+      "summary": "Anthropic made OpenTelemetry export generally available. Telemetry-destination requests no longer need the beta header, and responses without it use revised field names: delivery-health timestamps and errors move under traces, while delete responses use telemetry_destination_id. Older header-bearing clients keep the beta names. Compaction dashboards must read model and token usage from child model-request spans instead of the compaction span.",
+      "whyItMatters": "Monitoring integrations can lose health signals or miscount usage if clients and queries are upgraded without migration.",
+      "suggestedAction": "Update response parsing and compaction queries, then test destination creation, health checks and deletion before upgrading SDK or CLI callers.",
+      "tags": [
+        "coding-tools",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry/api",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-16",
+        "retrievedAt": "2026-12-17T06:01:57.952Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-16",
+          "eventDate": "2026-12-16",
+          "retrievedAt": "2026-12-17T06:01:57.952Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.sign-in-with-claude.beta-self-service.2026-12-16",
+      "title": "Claude introduces a self-service sign-in beta for apps and connectors",
+      "summary": "Anthropic launched signing in with Claude in beta and opened app creation in the Claude Console without an access request. Developers can test an app with up to ten users before submitting it for review. Setup requires an Admin in a first-party Claude API organization; teams using Claude only through a cloud platform need a separate first-party organization.",
+      "whyItMatters": "App and connector teams can evaluate Claude account sign-in while accounting for review and organization requirements.",
+      "suggestedAction": "Create a test app in an authorized first-party organization, configure its redirect URIs and validate sign-in before requesting publication review.",
+      "tags": [
+        "coding-tools",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-setup",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-16",
+        "retrievedAt": "2026-12-17T06:01:57.952Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-16",
+          "eventDate": "2026-12-16",
+          "retrievedAt": "2026-12-17T06:01:57.952Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.rust-sdk.public-beta.2026-12-16",
+      "title": "Anthropic releases its Rust SDK in public beta",
+      "summary": "Anthropic introduced a public-beta Rust SDK with typed requests and responses, streaming, structured outputs, automatic retries, pagination and OpenTelemetry tracing. It supports API-key authentication, Workload Identity Federation and ant CLI profiles. The documented installation uses the anthropic crate, giving Rust services an official client option while the SDK remains prerelease software.",
+      "whyItMatters": "Rust-based infrastructure services gain an official integration path for Claude with authentication and observability support.",
+      "suggestedAction": "Evaluate the anthropic crate in a small service, pin the chosen version and test authentication, streaming and retry behavior before adoption.",
+      "tags": [
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-16",
+        "retrievedAt": "2026-12-17T06:01:57.952Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-16",
+          "eventDate": "2026-12-16",
+          "retrievedAt": "2026-12-17T06:01:57.952Z"
+        }
+      ],
       "supersedesEventKey": null
     }
   ]
