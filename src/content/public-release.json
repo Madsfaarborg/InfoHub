@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-17T06-02-18-343Z-66ddb957",
-  "generatedAt": "2026-12-17T06:02:18.344Z",
+  "revision": "2026-12-18T06-08-16-996Z-2c58a0d6",
+  "generatedAt": "2026-12-18T06:08:16.998Z",
   "models": [
     {
       "observations": [
@@ -5284,6 +5284,154 @@
           "publishedDate": "2026-12-16",
           "eventDate": "2026-12-16",
           "retrievedAt": "2026-12-17T06:01:57.952Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "mistral.5-nano-and-flash.open-weight-preview.2026-12-17",
+      "title": "Mistral releases Nano and Flash previews with downloadable weights",
+      "summary": "Mistral released Mistral 5 Nano and Flash in public preview through its API, downloadable weights and paid Mistral Vibe access. Both document a one-million-token context window with function calling and structured outputs. The weights use the Mistral Ecosystem Open-Weight 5 license. Nano has about 95B total parameters and Flash about 422B; those totals alone do not establish workstation memory requirements.",
+      "whyItMatters": "Teams can compare hosted access with controlled deployments while checking licensing and actual infrastructure needs.",
+      "suggestedAction": "Pilot representative coding and document tasks, review the license for the intended deployment and verify exact quantization and memory requirements before self-hosting.",
+      "tags": [
+        "models-and-pricing",
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://mistral.ai/news/mistral-5/",
+        "publisher": "Mistral",
+        "publishedDate": "2026-12-17",
+        "eventDate": "2026-12-17",
+        "retrievedAt": "2026-12-18T06:07:57.663Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://docs.mistral.ai/models/mistral-5-nano",
+          "publisher": "Mistral",
+          "publishedDate": null,
+          "eventDate": "2026-12-17",
+          "retrievedAt": "2026-12-18T06:07:57.663Z"
+        },
+        {
+          "url": "https://docs.mistral.ai/models/mistral-5-flash",
+          "publisher": "Mistral",
+          "publishedDate": null,
+          "eventDate": "2026-12-17",
+          "retrievedAt": "2026-12-18T06:07:57.663Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "meta.muse-realtime-voice.api-release.2026-12-17",
+      "title": "Meta opens Muse Realtime Voice to API developers",
+      "summary": "Meta released Muse Realtime Voice to developers through the Meta Model API. The speech-to-speech model supports asynchronous delegation, letting a Muse text model or another agent perform work while the voice conversation continues. Developers can steer delegation, response timing, personality, speaking style, wording and voice, creating a configurable interface for voice-driven workflows.",
+      "whyItMatters": "Service-desk and customer-support teams gain another API option for conversational assistants that delegate longer tasks.",
+      "suggestedAction": "Check API availability and data handling, then test interruptions, delegation and response timing on a bounded support scenario before adoption.",
+      "tags": [
+        "models-and-pricing",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://research.meta.ai/blog/muse-realtime-voice",
+        "publisher": "Meta",
+        "publishedDate": "2026-12-17",
+        "eventDate": "2026-12-17",
+        "retrievedAt": "2026-12-18T06:07:57.663Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.efs.customer-offering-beta.2026-12-17",
+      "title": "Anthropic enables a beta for offering EFS to eligible customers",
+      "summary": "Approved companies can now offer Enterprise Frontier Safeguards to their own eligible customers in beta. EFS supports customer-facing Claude services with safety data stored in a bucket held by the provider or customer, and assigned responsibility for reviewing Safety Cases. Eligibility checks depend on whether the service accepts open-ended prompts and who controls its bucket and key.",
+      "whyItMatters": "MSPs building Claude services need to account for customer eligibility, safety-data ownership and operational review duties.",
+      "suggestedAction": "Confirm approval and platform availability with the account team, then follow the documented customer-onboarding path before enabling EFS for customer traffic.",
+      "tags": [
+        "cybersecurity",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-17",
+        "retrievedAt": "2026-12-18T06:07:57.663Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-17",
+          "eventDate": "2026-12-17",
+          "retrievedAt": "2026-12-18T06:07:57.663Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "unsloth.v0-1-936-beta.connected-apps.2026-12-17",
+      "title": "Unsloth beta adds connected apps and per-workflow tool selection",
+      "summary": "Unsloth v0.1.936-beta adds direct connections to 26 apps, including GitHub, Notion, Linear, Google Workspace and Telegram. Settings now allow importing existing MCP connections and selecting different MCP servers for scheduled tasks and chats. Users can choose which tools models may use, mention skills in chat and edit a model’s default settings without loading it.",
+      "whyItMatters": "Local-agent teams can evaluate practical application workflows with explicit tool selection for each use case.",
+      "suggestedAction": "Trial the beta with a test account, review connector permissions and choose the tools available to each chat or scheduled task before connecting work systems.",
+      "tags": [
+        "local-ai",
+        "coding-tools",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.936-beta",
+        "publisher": "Unsloth",
+        "publishedDate": "2026-12-17",
+        "eventDate": "2026-12-17",
+        "retrievedAt": "2026-12-18T06:07:57.663Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "ollama.v0-40-24-rc2.molmoweb2-browser-agent-support.2026-12-17",
+      "title": "Ollama prerelease adds local MolmoWeb2 browser-agent support",
+      "summary": "Ollama’s v0.40.24 prerelease adds local support for Ai2’s MolmoWeb2 browser-agent family in 2B, 4B, 9B and 27B sizes. These agents act on website screenshots through Ai2’s Chrome extension and a local agent server. The setup requires Python 3.10 or later, Chrome, Git and an appropriate Ollama runtime; downloading the model alone does not configure browser control.",
+      "whyItMatters": "Teams can evaluate local browser automation with a documented runtime and extension workflow.",
+      "suggestedAction": "Test the release candidate with the official agent setup and a disposable browser profile; verify the chosen model’s memory use and task reliability before wider use.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://ollama.com/library/molmoweb2",
+        "publisher": "Ollama",
+        "publishedDate": null,
+        "eventDate": "2026-12-17",
+        "retrievedAt": "2026-12-18T06:07:57.663Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://github.com/ollama/ollama/releases",
+          "publisher": "Ollama",
+          "publishedDate": "2026-12-17",
+          "eventDate": "2026-12-17",
+          "retrievedAt": "2026-12-18T06:07:57.663Z"
         }
       ],
       "supersedesEventKey": null
