@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-21T06-00-49-975Z-d09d7835",
-  "generatedAt": "2026-12-21T06:00:49.983Z",
+  "revision": "2026-12-21T07-07-08-888Z-b36a335c",
+  "generatedAt": "2026-12-21T07:07:08.888Z",
   "models": [
     {
       "observations": [
@@ -2839,7 +2839,7 @@
         },
         "note": "Google Interactions API thinking level. Task fit is editorial; actual token use and availability vary."
       },
-      "description": "Google Gemini 4 Hydrogen for multimodal input and text output. Review output and data-handling requirements before use.",
+      "description": "Google Gemini 4 Hydrogen for multimodal input and text output. Review output and data-handling requirements before use. Google released Gemini Helium as its successor on December 18, 2026. Google lists no shutdown date for gemini-4-hydrogen.",
       "toolUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-hydrogen",
       "price": {
         "input": 1.5,
@@ -2922,6 +2922,18 @@
           "url": "https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes",
           "kind": "provider",
           "checkedAt": "2026-12-14"
+        },
+        {
+          "label": "Google Helium release notes",
+          "url": "https://aistudio.google.com/docs/changelog#12-18-2026",
+          "kind": "provider",
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "label": "Google model lifecycle",
+          "url": "https://aistudio.google.com/docs/deprecations#gemini-4-models",
+          "kind": "provider",
+          "checkedAt": "2026-12-21"
         }
       ],
       "reviewedAt": "2026-11-27"
@@ -3394,6 +3406,147 @@
         }
       ],
       "reviewedAt": "2026-12-14"
+    },
+    {
+      "observations": [
+        {
+          "tasks": [
+            "coding",
+            "research",
+            "analysis",
+            "presentations"
+          ],
+          "kind": "Independent evaluation",
+          "summary": "Artificial Analysis measured Helium at high effort at 50 on Intelligence Index v5.1 and $2.28 per task. The xhigh variant reached 55 and averaged $3.80 per task.",
+          "scope": "December 18, 2026 release evaluation across the composite suite. The cost averages do not establish the price of an accepted result for an individual workflow.",
+          "label": "Artificial Analysis Helium release evaluation",
+          "url": "https://artificialanalysis.ai/articles/gemini-helium",
+          "checkedAt": "2026-12-21"
+        }
+      ],
+      "id": "gemini-helium-high",
+      "name": "Gemini Helium",
+      "developer": "Google",
+      "provider": "Gemini Developer API",
+      "modelId": "gemini-helium",
+      "tier": "balanced",
+      "deployment": "hosted",
+      "availability": "available",
+      "setting": {
+        "label": "High",
+        "parameters": {
+          "generation_config.thinking_level": "high"
+        },
+        "note": "Default thinking level on the Interactions API. The API also supports minimal, low, medium, and xhigh."
+      },
+      "description": "Gemini 4 Hydrogen’s successor, available on the free and paid Gemini Developer API tiers. PDF inputs default to rendered page images. Request page text explicitly when exact wording or cell contents matter.",
+      "toolUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-helium",
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cachedInput": 0.075,
+        "currency": "USD",
+        "verifiedAt": "2026-12-21",
+        "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-helium",
+        "note": "Standard paid Gemini Developer API rates in USD per million tokens, including billed thinking in output. The cache rate is for reads. Google Search grounding is billed per individual query after the shared 5,000-query monthly allowance, at $14 per 1,000 queries, subject to daily limits. Free-tier limits and data-use terms apply separately."
+      },
+      "limits": {
+        "contextTokens": 1048576,
+        "maxOutputTokens": 65536
+      },
+      "guidance": {},
+      "sources": [
+        {
+          "label": "Google model documentation",
+          "url": "https://aistudio.google.com/docs/models/gemini-helium",
+          "kind": "provider",
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "label": "Google settings and migration guide",
+          "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+          "kind": "provider",
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "label": "Google Gemini Developer API pricing",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-helium",
+          "kind": "provider",
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "label": "Artificial Analysis Gemini Helium evaluation",
+          "url": "https://artificialanalysis.ai/articles/gemini-helium",
+          "kind": "benchmark",
+          "checkedAt": "2026-12-21"
+        }
+      ],
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "observations": [
+        {
+          "tasks": [
+            "coding",
+            "debugging"
+          ],
+          "kind": "Provider guidance",
+          "summary": "DeepSeek reports lower completion times than the 1017 version on DeepSWE v1.1 and Terminal-Bench 4.1.",
+          "scope": "Provider release evaluation. This result does not verify equal budgets for InfoHub tasks or establish the value of the high-effort catalog profile.",
+          "label": "DeepSeek 1214 release evaluation",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "checkedAt": "2026-12-21"
+        }
+      ],
+      "id": "deepseek-v4-1-flash-1214-high",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "developer": "DeepSeek",
+      "provider": "DeepSeek Chat Completions API",
+      "modelId": "deepseek-flash",
+      "tier": "everyday",
+      "deployment": "hosted",
+      "availability": "available",
+      "setting": {
+        "label": "High",
+        "parameters": {
+          "thinking.type": "enabled",
+          "reasoning_effort": "high"
+        },
+        "note": "DeepSeek-native API in OpenAI Chat Completions format. Supported actual efforts are low, high, and max. The provider maps xhigh to high."
+      },
+      "description": "The DeepSeek API alias deepseek-flash currently points to the December 14 V4.1 Flash 1214 model. Record the served version when comparing results across dates.",
+      "toolUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cachedInput": 0.006,
+        "currency": "USD",
+        "verifiedAt": "2026-12-21",
+        "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+        "note": "Peak DeepSeek API rates in USD per million tokens. Off-peak rates are $0.15 uncached input, $0.003 cached input, and $0.60 output. Peak is 01:00–04:00 and 06:00–10:00 UTC on weekdays excluding Chinese public holidays. Provider tool usage and separate search or fetch API calls can affect total cost."
+      },
+      "guidance": {},
+      "sources": [
+        {
+          "label": "DeepSeek model aliases and peak pricing",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "kind": "provider",
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "label": "DeepSeek API thinking controls",
+          "url": "https://api-docs.deepseek.com/guides/thinking_mode/",
+          "kind": "provider",
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "label": "DeepSeek December 14 release notes",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "kind": "provider",
+          "checkedAt": "2026-12-21"
+        }
+      ],
+      "reviewedAt": "2026-12-21"
     }
   ],
   "benchmarks": [],
