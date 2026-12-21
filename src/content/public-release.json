@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-18T06-08-16-996Z-2c58a0d6",
-  "generatedAt": "2026-12-18T06:08:16.998Z",
+  "revision": "2026-12-21T06-00-49-975Z-d09d7835",
+  "generatedAt": "2026-12-21T06:00:49.983Z",
   "models": [
     {
       "observations": [
@@ -5434,6 +5434,206 @@
           "retrievedAt": "2026-12-18T06:07:57.663Z"
         }
       ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "google.gemini-helium.ga.2026-12-18",
+      "title": "Google releases Gemini Helium with new thinking and media defaults",
+      "summary": "Google released gemini-helium as generally available in Google AI Studio and the Gemini API on free and paid tiers. It has a unified 1,048,576-token context window and a default output limit of 65,536 tokens per request. Thinking levels are minimal, low, medium, high and xhigh, with high as default. Automatic video processing and PDF page-image extraction are enabled by default.",
+      "whyItMatters": "Teams evaluating a Hydrogen successor need to account for explicit thinking settings and changed document-processing defaults.",
+      "suggestedAction": "Test representative coding and document workloads, check pricing and PDF extraction settings, and verify background execution requirements before requesting longer outputs.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://aistudio.google.com/docs/models/gemini-helium",
+        "publisher": "Google",
+        "publishedDate": null,
+        "eventDate": "2026-12-18",
+        "retrievedAt": "2026-12-21T05:59:50.821Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+          "publisher": "Google",
+          "publishedDate": null,
+          "eventDate": "2026-12-18",
+          "retrievedAt": "2026-12-21T05:59:50.821Z"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/changelog",
+          "publisher": "Google",
+          "publishedDate": "2026-12-18",
+          "eventDate": "2026-12-18",
+          "retrievedAt": "2026-12-21T05:59:50.821Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "openai.gpt-live-1-2.video-and-turn-controls.2026-12-18",
+      "title": "GPT-Live-1.2 adds live video and conversation controls",
+      "summary": "OpenAI’s gpt-live-1.2 supports live camera input during a voice conversation through the same WebRTC connection. The update adds ten built-in voices and a speech_eagerness setting with low, medium and high values. Responses delegation can include audio from the latest caller turn alongside its transcript, allowing delegated work to use the original audio input.",
+      "whyItMatters": "Support and field-service developers can evaluate voice conversations that incorporate what a caller shows on camera.",
+      "suggestedAction": "Pilot a bounded support workflow and test camera toggling, delegation and response timing before using customer calls.",
+      "tags": [
+        "models-and-pricing",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+        "publisher": "OpenAI",
+        "publishedDate": null,
+        "eventDate": "2026-12-18",
+        "retrievedAt": "2026-12-21T05:59:50.821Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-12-18",
+          "eventDate": "2026-12-18",
+          "retrievedAt": "2026-12-21T05:59:50.821Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.tls.p384-certificate-migration.2026-12-18",
+      "title": "Claude certificate changes require a TLS compatibility check",
+      "summary": "Anthropic announced that certificates for the Claude API, Claude Console and claude.ai are changing to P-384 keys. Most clients need no changes, but TLS 1.2 clients or proxies without P-384 support can fail handshakes. Anthropic recommends TLS 1.3, which the API will require in the future, and advises reviewing certificate pins. No future enforcement date is specified.",
+      "whyItMatters": "Legacy inspection proxies and pinned clients may interrupt Claude access even when application credentials remain valid.",
+      "suggestedAction": "Test the production client and proxy path for P-384 support, enable TLS 1.3 where supported and review certificate pins using Anthropic’s migration guidance.",
+      "tags": [
+        "cybersecurity",
+        "networking"
+      ],
+      "urgency": "time-sensitive",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/api/errors",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-18",
+        "retrievedAt": "2026-12-21T05:59:50.821Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-18",
+          "eventDate": "2026-12-18",
+          "retrievedAt": "2026-12-21T05:59:50.821Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.mcp-connector.image-results-beta.2026-12-18",
+      "title": "Claude MCP connector adds image results in beta",
+      "summary": "Anthropic added image results to its MCP connector beta. With mcp-client-2026-11-21 as the request’s only MCP beta header, Claude can receive tool-returned images such as charts or screenshots, and responses can include image blocks inside mcp_tool_result. The documentation warns that server images reach Claude before application code can inspect them and may contain instructions.",
+      "whyItMatters": "Agents can interpret visual tool output, while connector owners need to consider image-borne prompt injection.",
+      "suggestedAction": "Trial a trusted MCP server, update result-block handling and test continuation when images are omitted before enabling visual tools broadly.",
+      "tags": [
+        "coding-tools",
+        "cybersecurity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-18",
+        "retrievedAt": "2026-12-21T05:59:50.821Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-18",
+          "eventDate": "2026-12-18",
+          "retrievedAt": "2026-12-21T05:59:50.821Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "meta.muse-glimmer-1-5.release-and-local-runtime-support.2026-12-18",
+      "title": "Meta releases Muse Glimmer 1.5 with local runtime support",
+      "summary": "Meta released Muse Glimmer 1.5, a 30B dense multimodal model with downloadable full-precision weights, quantized variants and optional DFlash-2 drafters. The official checkpoint lists Apache 2.0 licensing. Ollama 0.40.25 and Unsloth v0.1.939-beta add runtime support. Hardware fit depends on the selected weights, quantization, context and backend; vendor speed and memory examples do not establish performance on another workstation.",
+      "whyItMatters": "Local-model users gain a new candidate for coding, visual reasoning and agent workflows on controlled infrastructure.",
+      "suggestedAction": "Choose the exact checkpoint and runtime, verify memory and context settings, and test tool behavior and representative tasks before adopting it.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "publisher": "Meta",
+        "publishedDate": "2026-12-18",
+        "eventDate": "2026-12-18",
+        "retrievedAt": "2026-12-21T05:59:50.821Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "publisher": "Meta",
+          "publishedDate": null,
+          "eventDate": "2026-12-18",
+          "retrievedAt": "2026-12-21T05:59:50.821Z"
+        },
+        {
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+          "publisher": "Ollama",
+          "publishedDate": "2026-12-19",
+          "eventDate": "2026-12-19",
+          "retrievedAt": "2026-12-21T05:59:50.821Z"
+        },
+        {
+          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta",
+          "publisher": "Unsloth",
+          "publishedDate": "2026-12-19",
+          "eventDate": "2026-12-19",
+          "retrievedAt": "2026-12-21T05:59:50.821Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "lmstudio.v0-4-32.model-defaults-and-tool-parsing.2026-12-19",
+      "title": "LM Studio 0.4.32 adopts model defaults and updates tool parsing",
+      "summary": "LM Studio 0.4.32 adds model-provided sampling defaults for GGUF models and reads recommended MLX sampling settings from generation_config.json on Mac. It also adds DeepSeek V4.1 reasoning and tool-call parsing, recognizes NemoChonk tool templates, and fixes Muse Glimmer 1.5 commentary parsing. Mac users gain per-model oMLX RAM prompt-cache limits; cloned installations may require signing in to LM Link again.",
+      "whyItMatters": "Local agents can use different defaults after upgrading, making saved settings and tool execution worth rechecking.",
+      "suggestedAction": "Review model settings after upgrading, test tool calls on the selected backend and set prompt-cache limits appropriate to the machine.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.32",
+        "publisher": "LM Studio",
+        "publishedDate": "2026-12-19",
+        "eventDate": "2026-12-19",
+        "retrievedAt": "2026-12-21T05:59:50.821Z"
+      },
+      "additionalSources": [],
       "supersedesEventKey": null
     }
   ]
