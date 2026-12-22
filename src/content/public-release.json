@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-21T07-07-08-888Z-b36a335c",
-  "generatedAt": "2026-12-21T07:07:08.888Z",
+  "revision": "2026-12-22T06-10-18-616Z-90ca4158",
+  "generatedAt": "2026-12-22T06:10:18.626Z",
   "models": [
     {
       "observations": [
@@ -5785,6 +5785,184 @@
         "publishedDate": "2026-12-19",
         "eventDate": "2026-12-19",
         "retrievedAt": "2026-12-21T05:59:50.821Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.claude-opus-5-6.release.2026-12-21",
+      "title": "Claude Opus 5.6 launches with data-retention and migration requirements",
+      "summary": "Anthropic released claude-opus-5-6 on the Claude API and supported AWS, Google Cloud and Microsoft Foundry platforms. Standard API pricing is USD 4 per million input tokens and USD 20 per million output tokens. Opus 5.6 requires 30-day retention unless the organization qualifies for zero data retention; integrations that edit earlier conversation turns need migration review.",
+      "whyItMatters": "MSP teams need to validate customer data-handling arrangements and agent compatibility before adopting the new coding and knowledge-work model.",
+      "suggestedAction": "Check retention eligibility for each deployment, run the Opus 5.6 migration checklist, and evaluate existing coding tasks before changing defaults.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-21",
+        "retrievedAt": "2026-12-22T06:08:57.893Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-21",
+          "eventDate": "2026-12-21",
+          "retrievedAt": "2026-12-22T06:08:57.893Z"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+          "publisher": "Anthropic",
+          "publishedDate": null,
+          "eventDate": "2026-12-21",
+          "retrievedAt": "2026-12-22T06:08:57.893Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.claude-sonnet-5-6.release.2026-12-21",
+      "title": "Claude Sonnet 5.6 launches with always-on thinking and medium default effort",
+      "summary": "Anthropic released claude-sonnet-5-6 at USD 2 per million input tokens and USD 10 per million output tokens on the Claude API. Thinking is always enabled and effort defaults to medium. Requests that disable thinking or edit earlier conversation turns can fail, while thinking summaries arrive after reasoning finishes rather than continuously.",
+      "whyItMatters": "Existing Sonnet integrations may need request and progress-display changes before teams can compare the new model fairly.",
+      "suggestedAction": "Update the SDK, set effort explicitly, check the migration guide and test tool loops and streaming progress before replacing Sonnet 5.5.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-21",
+        "retrievedAt": "2026-12-22T06:08:57.893Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-21",
+          "eventDate": "2026-12-21",
+          "retrievedAt": "2026-12-22T06:08:57.893Z"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide",
+          "publisher": "Anthropic",
+          "publishedDate": null,
+          "eventDate": "2026-12-21",
+          "retrievedAt": "2026-12-22T06:08:57.893Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "openai.gpt-6-2-cyber.restricted-api-release.2026-12-21",
+      "title": "GPT-6.2 Cyber becomes available to approved security organizations",
+      "summary": "OpenAI added GPT-6.2 Cyber to the Responses API for authorized security research, including code and binary vulnerability investigation and patch verification. Access requires an API organization enrolled in Daybreak Red and specific approval for GPT-6.2 Cyber. Existing GPT-6 Cyber access does not establish access to the new model, which has separate rate limits.",
+      "whyItMatters": "Security consultants can assess a new defensive research option, but availability must be checked for each approved organization.",
+      "suggestedAction": "Check organizational approval, project credentials and rate limits before planning a controlled patch-verification evaluation.",
+      "tags": [
+        "cybersecurity",
+        "models-and-pricing"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+        "publisher": "OpenAI",
+        "publishedDate": null,
+        "eventDate": "2026-12-21",
+        "retrievedAt": "2026-12-22T06:08:57.893Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-12-21",
+          "eventDate": "2026-12-21",
+          "retrievedAt": "2026-12-22T06:08:57.893Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "mistral.voxtral-3-1.hosted-public-preview.2026-12-21",
+      "title": "Mistral previews Voxtral 3.1 transcription and speech generation",
+      "summary": "Mistral announced four hosted Voxtral 3.1 models in public preview through its API and AI Studio: Mini and Small offline transcription, Mini realtime transcription, and Mini TTS. Offline transcription supports diarization across 54 languages. New controls include candidate-language selection and realtime transcription flush; audio uploads support up to 2 GB through the API and 1 GB in AI Studio.",
+      "whyItMatters": "Operations and commercial teams can trial meeting transcription and voice workflows with explicit preview status and hosted processing.",
+      "suggestedAction": "Trial approved recordings in AI Studio, verify language coverage and data-handling requirements, and use the exact 3.1 model IDs for API tests.",
+      "tags": [
+        "business-productivity",
+        "creative-tools",
+        "models-and-pricing"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+        "publisher": "Mistral",
+        "publishedDate": "2026-12-21",
+        "eventDate": "2026-12-21",
+        "retrievedAt": "2026-12-22T06:08:57.893Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "unsloth.v0-1-940-beta.compaction-and-local-agent-connections.2026-12-21",
+      "title": "Unsloth beta adds adjustable compaction and local Claude Desktop connections",
+      "summary": "Unsloth v0.1.940-beta adds configurable automatic context-compaction thresholds and a manual Compact control. Its release notes document connecting Claude Desktop to a loaded local model on macOS, Windows and Linux, plus a diagnostic command for agent setup and context budgets. The beta also adds audio-recording input for MLX models on Mac.",
+      "whyItMatters": "Teams experimenting with local agents have new connection and context-management controls to evaluate on their own workloads.",
+      "suggestedAction": "Test the beta in a separate environment with a supported local model; verify tool calls, compaction recovery and audio support before routine use.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta",
+        "publisher": "Unsloth",
+        "publishedDate": "2026-12-21",
+        "eventDate": "2026-12-21",
+        "retrievedAt": "2026-12-22T06:08:57.893Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "microsoft.security-exposure-management.ai-business-roles-preview.2026-12-21",
+      "title": "Microsoft previews AI-inferred business roles in the exposure graph",
+      "summary": "Microsoft Security Exposure Management now offers AI-generated effectiveBusinessRoles and effectiveDepartments on user nodes in limited public preview. The properties normalize Entra ID or Active Directory job and department data and expose confidence and inference metadata through advanced hunting. Microsoft warns that inferred values can be inaccurate and are not currently used to assess asset criticality.",
+      "whyItMatters": "SOC and identity teams can add business context to exposure investigations while reviewing inferred labels before relying on them.",
+      "suggestedAction": "Check preview availability, inspect the properties in ExposureGraphNodes, and review confidence and inference metadata against authoritative identity records.",
+      "tags": [
+        "cybersecurity",
+        "microsoft-and-cloud"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
+        "publisher": "Microsoft",
+        "publishedDate": null,
+        "eventDate": "2026-12-21",
+        "retrievedAt": "2026-12-22T06:08:57.893Z"
       },
       "additionalSources": [],
       "supersedesEventKey": null
