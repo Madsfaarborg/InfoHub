@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-22T06-10-18-616Z-90ca4158",
-  "generatedAt": "2026-12-22T06:10:18.626Z",
+  "revision": "2026-12-23T06-06-53-087Z-f9e13e11",
+  "generatedAt": "2026-12-23T06:06:53.102Z",
   "models": [
     {
       "observations": [
@@ -5963,6 +5963,115 @@
         "publishedDate": null,
         "eventDate": "2026-12-21",
         "retrievedAt": "2026-12-22T06:08:57.893Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.resumable-messages.beta.2026-12-22",
+      "title": "Claude adds Resumable Messages in beta",
+      "summary": "Anthropic launched Resumable Messages in beta with the resumption-2026-10-08 header. Responses stopped by max_tokens, a server timeout or pause_turn can return a resumption token. Clients send the complete response blocks back with that token to continue generation from the stopping point instead of treating the response as complete.",
+      "whyItMatters": "Long-running coding and document workflows gain an explicit continuation mechanism for interrupted model output.",
+      "suggestedAction": "Test token handling and complete-block replay in a staging integration, checking model and platform availability before enabling the beta.",
+      "tags": [
+        "coding-tools",
+        "work-practices"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-22",
+        "retrievedAt": "2026-12-23T06:05:36.800Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-22",
+          "eventDate": "2026-12-22",
+          "retrievedAt": "2026-12-23T06:05:36.800Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "anthropic.enterprise-analytics.null-fields-and-cost-timing.2026-12-22",
+      "title": "Claude Enterprise reports change null handling and cost timing",
+      "summary": "Claude Enterprise usage and cost reports can now return null for model, product and context_window on data from November 1, 2026 UTC. Some costs also appear during the month rather than only after closing. Anthropic says these are not new charges and recommends retrieving November and December again to replace previously saved rows.",
+      "whyItMatters": "MSP reporting pipelines may reject nullable dimensions or compare outdated monthly totals unless their imports are updated.",
+      "suggestedAction": "Accept nullable report dimensions and refresh November and December 2026 rows in saved cost and usage reports.",
+      "tags": [
+        "microsoft-and-cloud",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://platform.claude.com/docs/en/manage-claude/analytics-api",
+        "publisher": "Anthropic",
+        "publishedDate": null,
+        "eventDate": "2026-12-22",
+        "retrievedAt": "2026-12-23T06:05:36.800Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-22",
+          "eventDate": "2026-12-22",
+          "retrievedAt": "2026-12-23T06:05:36.800Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "lmstudio.bionic.ios-launch.2026-12-22",
+      "title": "Bionic for iOS adds remote control of desktop and server agents",
+      "summary": "LM Studio released Bionic for iPhone and iPad. Remote mode connects to Bionic on desktops or llmster on headless servers through LM Link, letting users continue agent sessions, inspect file diffs and approve tool calls. The app also supports chat with models hosted on the user’s own hardware and compatible on-device Apple Foundation models.",
+      "whyItMatters": "Engineers can inspect and continue local agent work from a phone while keeping execution on a linked workstation or server.",
+      "suggestedAction": "Install Bionic on both devices, enable remote agent control on the host and test approvals with a disposable project before using production workspaces.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://lmstudio.ai/blog/bionic-ios",
+        "publisher": "LM Studio",
+        "publishedDate": "2026-12-22",
+        "eventDate": "2026-12-22",
+        "retrievedAt": "2026-12-23T06:05:36.800Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "moonshot.kimi-k3-2-flash.product-rollout.2026-12-22",
+      "title": "Kimi K3.2 Flash rolls out in Kimi apps ahead of API and weights",
+      "summary": "Moonshot announced Kimi K3.2 Flash across Kimi Work, Kimi Code, its website and mobile apps, with rollout taking up to 12 hours. The model supports a 1M-token context window and native image and video input. General API access and downloadable weights are promised for coming weeks, rather than available through this announcement.",
+      "whyItMatters": "Teams can trial the hosted product while separating current app access from future API integration and local deployment.",
+      "suggestedAction": "Check access in Kimi Work or Kimi Code and evaluate representative tasks; wait for released API documentation or checkpoints before planning deployment.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools",
+        "business-productivity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "publisher": "Moonshot AI",
+        "publishedDate": null,
+        "eventDate": null,
+        "retrievedAt": "2026-12-23T06:05:36.800Z"
       },
       "additionalSources": [],
       "supersedesEventKey": null
