@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-23T06-06-53-087Z-f9e13e11",
-  "generatedAt": "2026-12-23T06:06:53.102Z",
+  "revision": "2026-12-24T06-01-50-188Z-0d93de13",
+  "generatedAt": "2026-12-24T06:01:50.194Z",
   "models": [
     {
       "observations": [
@@ -6072,6 +6072,61 @@
         "publishedDate": null,
         "eventDate": null,
         "retrievedAt": "2026-12-23T06:05:36.800Z"
+      },
+      "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "zai.glm-5-4.open-weight-release.2026-12-23",
+      "title": "GLM-5.4 weights arrive with documented local serving options",
+      "summary": "Z.ai published GLM-5.4 model weights on Hugging Face, with repository history recording the initial upload on December 23. The model card identifies a Loop Transformer architecture and lists SGLang, vLLM, TokenSpeed and Transformers for local deployment. The repository includes its own license; downloadable weights should not be treated as a guarantee of permissive licensing or workstation suitability.",
+      "whyItMatters": "Infrastructure teams have another self-hosted model to assess for coding and broader automation workloads.",
+      "suggestedAction": "Review the repository license, runtime support and deployment requirements before downloading; benchmark representative tasks before changing model guidance.",
+      "tags": [
+        "local-ai",
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "publisher": "Z.ai",
+        "publishedDate": null,
+        "eventDate": "2026-12-23",
+        "retrievedAt": "2026-12-24T06:01:01.099Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+          "publisher": "Z.ai",
+          "publishedDate": "2026-12-23",
+          "eventDate": "2026-12-23",
+          "retrievedAt": "2026-12-24T06:01:01.099Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "unsloth.v0-1-941-beta.project-folders-and-git.2026-12-23",
+      "title": "Unsloth beta adds project folders and Git operations in chat",
+      "summary": "Unsloth v0.1.941-beta adds project folders with instructions, memory, skills and connected apps, plus Git operations inside chat. Users can inspect diffs, commit selected files, push branches and browse history. A chat can use its own branch through a worktree, while project-discovered skills stay disabled until explicitly enabled.",
+      "whyItMatters": "Developers testing local agents can review changes and manage project context within the same workflow.",
+      "suggestedAction": "Trial the beta on a disposable repository, inspect diffs before committing and enable only the project skills and connected apps needed for the task.",
+      "tags": [
+        "local-ai",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta",
+        "publisher": "Unsloth",
+        "publishedDate": "2026-12-23",
+        "eventDate": "2026-12-23",
+        "retrievedAt": "2026-12-24T06:01:01.099Z"
       },
       "additionalSources": [],
       "supersedesEventKey": null
