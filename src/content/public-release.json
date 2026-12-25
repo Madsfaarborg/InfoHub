@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-24T06-01-50-188Z-0d93de13",
-  "generatedAt": "2026-12-24T06:01:50.194Z",
+  "revision": "2026-12-25T06-02-38-631Z-f6828cf5",
+  "generatedAt": "2026-12-25T06:02:38.640Z",
   "models": [
     {
       "observations": [
@@ -6129,6 +6129,38 @@
         "retrievedAt": "2026-12-24T06:01:01.099Z"
       },
       "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "tencent.hy4-1-flash.open-weights.2026-12-24",
+      "title": "Tencent publishes Hy4.1 flash weights and an official INT4 checkpoint",
+      "summary": "Tencent released Hy4.1 flash and Hy4.1 flash-INT4 as downloadable weights under the Tencent Hy License. The model accepts text and images and supports up to 1,048,576 context tokens. Its documentation provides vLLM and SGLang serving recipes and high or no_think reasoning settings; Transformers support currently requires the linked development revision.",
+      "whyItMatters": "Infrastructure teams can assess another self-hosted multimodal model with explicit quantization and serving guidance.",
+      "suggestedAction": "Review the Tencent Hy License, pinned runtime requirements and actual memory needs before deployment; test representative tasks without assuming that active parameter count determines workstation fit.",
+      "tags": [
+        "local-ai",
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "publisher": "Tencent",
+        "publishedDate": null,
+        "eventDate": null,
+        "retrievedAt": "2026-12-25T06:01:50.925Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+          "publisher": "Tencent",
+          "publishedDate": null,
+          "eventDate": null,
+          "retrievedAt": "2026-12-25T06:01:50.925Z"
+        }
+      ],
       "supersedesEventKey": null
     }
   ]
