@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-25T06-02-38-631Z-f6828cf5",
-  "generatedAt": "2026-12-25T06:02:38.640Z",
+  "revision": "2026-12-28T06-06-21-566Z-ebe2b4ec",
+  "generatedAt": "2026-12-28T06:06:21.572Z",
   "models": [
     {
       "observations": [
@@ -6159,6 +6159,45 @@
           "publishedDate": null,
           "eventDate": null,
           "retrievedAt": "2026-12-25T06:01:50.925Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "inclusionai.ling-3-3-flash.release-and-serving.2026-12-26",
+      "title": "Ling-3.3-flash weights arrive with multimodal inputs and SGLang serving guidance",
+      "summary": "inclusionAI released Ling-3.3-flash weights under the MIT license, supporting text, image and video inputs in a 1M-token context window. Its current SGLang quickstart documents standard serving on eight H200 or B200 GPUs and links a separate DSpark draft model for speculative decoding. These are server deployment recipes, rather than evidence of desktop compatibility.",
+      "whyItMatters": "Infrastructure teams evaluating self-hosted multimodal agents have another model with explicit serving requirements to assess.",
+      "suggestedAction": "Review the model card and hardware-specific cookbook, then test representative multimodal workflows before considering a deployment or changing recommendations.",
+      "tags": [
+        "local-ai",
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "publisher": "inclusionAI",
+        "publishedDate": null,
+        "eventDate": null,
+        "retrievedAt": "2026-12-28T06:05:57.192Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark",
+          "publisher": "inclusionAI",
+          "publishedDate": null,
+          "eventDate": null,
+          "retrievedAt": "2026-12-28T06:05:57.192Z"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+          "publisher": "inclusionAI",
+          "publishedDate": null,
+          "eventDate": null,
+          "retrievedAt": "2026-12-28T06:05:57.192Z"
         }
       ],
       "supersedesEventKey": null
