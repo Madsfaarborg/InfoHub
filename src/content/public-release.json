@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-28T06-06-21-566Z-ebe2b4ec",
-  "generatedAt": "2026-12-28T06:06:21.572Z",
+  "revision": "2026-12-28T07-03-10-642Z-15fe87ea",
+  "generatedAt": "2026-12-28T07:03:10.642Z",
   "models": [
     {
       "observations": [
@@ -3547,6 +3547,208 @@
         }
       ],
       "reviewedAt": "2026-12-21"
+    },
+    {
+      "observations": [
+        {
+          "tasks": [
+            "coding"
+          ],
+          "kind": "Independent evaluation",
+          "summary": "In the Claude Code comparison, Sonnet 5.6 medium scored 43 on FrontierCode-AA 2.0 at $0.66 per task across the index. High effort scored 51 at $1.00.",
+          "scope": "Artificial Analysis Coding Agent Index v2.1 using Claude Code and default fallback. Costs are benchmark averages. Results apply to that harness and task mix.",
+          "label": "Artificial Analysis Claude Code results",
+          "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/codex-vs-claude-code",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "tasks": [
+            "coding",
+            "debugging"
+          ],
+          "kind": "Provider guidance",
+          "summary": "Sonnet 5.6 rejects fixed thinking budgets. Set adaptive thinking and select an effort level with output_config.effort.",
+          "scope": "Anthropic Claude Messages API migration guidance for this model version.",
+          "label": "Anthropic model migration guide",
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "tasks": [
+            "research",
+            "presentations",
+            "analysis"
+          ],
+          "kind": "Independent evaluation",
+          "summary": "Artificial Analysis reported a lower AA-Briefcase v1.1 Elo for Claude Sonnet 5.6 than for its 5.5 predecessor at max effort.",
+          "scope": "December 21 Intelligence Index v5.1 release evaluation with default fallback. This comparison uses max effort and reflects the tested knowledge-work tasks.",
+          "label": "Artificial Analysis 5.6 release evaluation",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "checkedAt": "2026-12-28"
+        }
+      ],
+      "id": "claude-sonnet-5-6-medium",
+      "name": "Claude Sonnet 5.6",
+      "developer": "Anthropic",
+      "provider": "Claude Messages API",
+      "modelId": "claude-sonnet-5-6",
+      "tier": "balanced",
+      "deployment": "hosted",
+      "availability": "available",
+      "setting": {
+        "label": "Medium · adaptive thinking",
+        "parameters": {
+          "thinking.type": "adaptive",
+          "output_config.effort": "medium"
+        },
+        "note": "Standard Claude Messages API. Medium is the default effort. Adaptive thinking is always on."
+      },
+      "description": "December 21 Claude API release for evaluating scoped coding and tool-assisted work. Adaptive thinking is always on and medium is the default effort.",
+      "toolUrl": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cachedInput": 0.1,
+        "currency": "USD",
+        "verifiedAt": "2026-12-28",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "note": "Standard direct Claude API rates in USD per million tokens. Output includes billed thinking. Cache writes cost $2.5 for 5 minutes or $4 for 1 hour per million tokens. Tool charges are separate."
+      },
+      "guidance": {},
+      "sources": [
+        {
+          "label": "Anthropic model and access documentation",
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+          "kind": "provider",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "label": "Anthropic Messages API effort controls",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+          "kind": "provider",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "label": "Anthropic model migration guide",
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide",
+          "kind": "provider",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "label": "Anthropic Claude API prices",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "kind": "provider",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "label": "Artificial Analysis Claude Code comparison",
+          "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/codex-vs-claude-code",
+          "kind": "benchmark",
+          "checkedAt": "2026-12-28"
+        }
+      ],
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "observations": [
+        {
+          "tasks": [
+            "coding"
+          ],
+          "kind": "Independent evaluation",
+          "summary": "In the Claude Code comparison, Opus 5.6 medium scored 53 on FrontierCode-AA 2.0 at $1.64 per task across the index. High effort scored 54 at $2.06, and xhigh scored 55 at $3.11.",
+          "scope": "Artificial Analysis Coding Agent Index v2.1 using Claude Code and default fallback. Costs are benchmark averages. Results apply to that harness and task mix.",
+          "label": "Artificial Analysis Claude Code results",
+          "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/codex-vs-claude-code",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "tasks": [
+            "coding",
+            "debugging"
+          ],
+          "kind": "Provider guidance",
+          "summary": "Anthropic documents migration limits on editing system instructions, tool definitions, or earlier messages in an existing conversation.",
+          "scope": "Anthropic Claude Messages API migration guidance for this model version.",
+          "label": "Anthropic model migration guide",
+          "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "tasks": [
+            "research",
+            "presentations",
+            "analysis"
+          ],
+          "kind": "Independent evaluation",
+          "summary": "Artificial Analysis reported a lower AA-Briefcase v1.1 Elo for Claude Opus 5.6 than for its 5.5 predecessor at max effort.",
+          "scope": "December 21 Intelligence Index v5.1 release evaluation with default fallback. This comparison uses max effort and reflects the tested knowledge-work tasks.",
+          "label": "Artificial Analysis 5.6 release evaluation",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "checkedAt": "2026-12-28"
+        }
+      ],
+      "id": "claude-opus-5-6-medium",
+      "name": "Claude Opus 5.6",
+      "developer": "Anthropic",
+      "provider": "Claude Messages API",
+      "modelId": "claude-opus-5-6",
+      "tier": "deep",
+      "deployment": "hosted",
+      "availability": "available",
+      "setting": {
+        "label": "Medium · adaptive thinking",
+        "parameters": {
+          "thinking.type": "adaptive",
+          "output_config.effort": "medium"
+        },
+        "note": "Standard Claude Messages API. Medium is the default effort. Adaptive thinking is always on."
+      },
+      "description": "December 21 Claude API release for evaluating larger repository changes and agentic work. The direct Claude API requires 30-day data retention unless the organization is eligible to use this model with zero data retention.",
+      "toolUrl": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cachedInput": 0.2,
+        "currency": "USD",
+        "verifiedAt": "2026-12-28",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "note": "Standard direct Claude API rates in USD per million tokens. Output includes billed thinking. Cache writes cost $5 for 5 minutes or $8 for 1 hour per million tokens. Tool charges are separate."
+      },
+      "guidance": {},
+      "sources": [
+        {
+          "label": "Anthropic model and access documentation",
+          "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+          "kind": "provider",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "label": "Anthropic Messages API effort controls",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+          "kind": "provider",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "label": "Anthropic model migration guide",
+          "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+          "kind": "provider",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "label": "Anthropic Claude API prices",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "kind": "provider",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "label": "Artificial Analysis Claude Code comparison",
+          "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/codex-vs-claude-code",
+          "kind": "benchmark",
+          "checkedAt": "2026-12-28"
+        }
+      ],
+      "reviewedAt": "2026-12-28"
     }
   ],
   "benchmarks": [],
