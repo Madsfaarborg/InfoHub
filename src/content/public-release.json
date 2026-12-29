@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-28T07-03-10-642Z-15fe87ea",
-  "generatedAt": "2026-12-28T07:03:10.642Z",
+  "revision": "2026-12-29T06-06-05-900Z-05b6e6e6",
+  "generatedAt": "2026-12-29T06:06:05.903Z",
   "models": [
     {
       "observations": [
@@ -6402,6 +6402,61 @@
           "retrievedAt": "2026-12-28T06:05:57.192Z"
         }
       ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "moonshot.kimi-k3-2-flash.api-availability.2026-12-28",
+      "title": "Kimi K3.2 Flash becomes available through the first-party API",
+      "summary": "Kimi now documents kimi-k3.2-flash on its first-party API, following the earlier product rollout that promised API access later. The quickstart covers a 1M-token context window, native image and video inputs, streaming, tool calls and reasoning controls. API integration is a separate access path from Kimi app or Kimi Code membership.",
+      "whyItMatters": "Developers can assess a hosted integration rather than relying solely on app-based trials.",
+      "suggestedAction": "Create or verify an API account, check the regional endpoint and billing terms, and test representative tool and visual-input requests before production use.",
+      "tags": [
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+        "publisher": "Moonshot AI",
+        "publishedDate": null,
+        "eventDate": null,
+        "retrievedAt": "2026-12-29T06:05:13.258Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://platform.kimi.com/docs/changelog",
+          "publisher": "Moonshot AI",
+          "publishedDate": null,
+          "eventDate": null,
+          "retrievedAt": "2026-12-29T06:05:13.258Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "unsloth.v0-1-943-beta.backup-firewall-and-creative-tools.2026-12-28",
+      "title": "Unsloth beta adds backups, network controls and expanded creative workflows",
+      "summary": "Unsloth v0.1.943-beta adds backup and restore for chats, files, Library and settings, plus a network firewall controlling which websites chat, Python and Terminal can reach. Its creative pages include speaker-labelled transcripts with Word and PDF export, shared image and video galleries, and video queuing. The release also introduces Dynamic v3.5 Qwen4 GGUF quantizations.",
+      "whyItMatters": "Teams trialling local agents gain recovery and network-access controls alongside practical transcription and media workflows.",
+      "suggestedAction": "Test backups and restores in a separate environment, restrict network access for agent tasks, and validate transcript exports and chosen quantizations on the intended hardware.",
+      "tags": [
+        "local-ai",
+        "creative-tools",
+        "cybersecurity"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "none",
+      "primarySource": {
+        "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta",
+        "publisher": "Unsloth",
+        "publishedDate": "2026-12-28",
+        "eventDate": "2026-12-28",
+        "retrievedAt": "2026-12-29T06:05:13.258Z"
+      },
+      "additionalSources": [],
       "supersedesEventKey": null
     }
   ]
