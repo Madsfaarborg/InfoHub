@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-29T06-06-05-900Z-05b6e6e6",
-  "generatedAt": "2026-12-29T06:06:05.903Z",
+  "revision": "2026-12-30T06-05-48-689Z-82795375",
+  "generatedAt": "2026-12-30T06:05:48.691Z",
   "models": [
     {
       "observations": [
@@ -6457,6 +6457,38 @@
         "retrievedAt": "2026-12-29T06:05:13.258Z"
       },
       "additionalSources": [],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "openbmb.minicpm-o-5-5.open-weight-release.2026-12-29",
+      "title": "OpenBMB releases MiniCPM-o 5.5 weights for live audio and video agents",
+      "summary": "OpenBMB released MiniCPM-o 5.5 model weights and deployment guides on December 29, following its December 23 API launch. The Apache 2.0 model uses a 35B-A3B mixture-of-experts architecture and supports continuous live audio and video input while producing speech and calling tools. Official resources include BF16 weights and quantized GGUF, AWQ and GPTQ options.",
+      "whyItMatters": "Teams can evaluate self-hosted voice and visual assistants with tool access rather than relying solely on the hosted API.",
+      "suggestedAction": "Review the exact checkpoint, runtime and hardware requirements, then trial a constrained voice or visual-assistance workflow with explicit tool permissions.",
+      "tags": [
+        "local-ai",
+        "business-productivity",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "publisher": "OpenBMB",
+        "publishedDate": null,
+        "eventDate": "2026-12-29",
+        "retrievedAt": "2026-12-30T06:05:08.033Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "publisher": "OpenBMB",
+          "publishedDate": null,
+          "eventDate": "2026-12-29",
+          "retrievedAt": "2026-12-30T06:05:08.033Z"
+        }
+      ],
       "supersedesEventKey": null
     }
   ]
