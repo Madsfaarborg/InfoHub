@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-30T06-05-48-689Z-82795375",
-  "generatedAt": "2026-12-30T06:05:48.691Z",
+  "revision": "2026-12-31T06-05-16-643Z-7c2929d3",
+  "generatedAt": "2026-12-31T06:05:16.646Z",
   "models": [
     {
       "observations": [
@@ -6487,6 +6487,76 @@
           "publishedDate": null,
           "eventDate": "2026-12-29",
           "retrievedAt": "2026-12-30T06:05:08.033Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "alibaba.qwen-image-3-5.hosted-release.2026-12-30",
+      "title": "Qwen-Image-3.5 adds multi-reference editing and transparent image output",
+      "summary": "Alibaba Cloud Model Studio lists qwen-image-3.5 for hosted image generation and editing. Requests support up to ten reference images and RGBA output for transparent assets. The API exposes separate consistent_edit and force_rgba controls, which cannot be enabled together. Input and output images are billed separately; this is a hosted service announcement rather than downloadable weights.",
+      "whyItMatters": "Marketing teams can trial product composites and transparent campaign assets with explicit editing controls.",
+      "suggestedAction": "Trial approved assets in Model Studio, choose either iterative consistency or forced transparency, and check deployment scope and per-image charges before campaign use.",
+      "tags": [
+        "creative-tools",
+        "models-and-pricing"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+        "publisher": "Alibaba Cloud",
+        "publishedDate": null,
+        "eventDate": "2026-12-30",
+        "retrievedAt": "2026-12-31T06:04:31.681Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference",
+          "publisher": "Alibaba Cloud",
+          "publishedDate": null,
+          "eventDate": "2026-12-30",
+          "retrievedAt": "2026-12-31T06:04:31.681Z"
+        },
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+          "publisher": "Alibaba Cloud",
+          "publishedDate": null,
+          "eventDate": "2026-12-30",
+          "retrievedAt": "2026-12-31T06:04:31.681Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "alibaba.qwen-audio-4-asr.hosted-release.2026-12-30",
+      "title": "Qwen-Audio-4-ASR adds hosted speaker-labelled transcription",
+      "summary": "Alibaba Cloud added qwen-audio-4-asr for speech recognition and speaker diarization, with speaker labels and timestamps in transcripts. The release notes also list qwen-audio-4-asr-streaming with optional realtime diarization. The HTTP ASR reference documents workspace endpoints in Singapore, Beijing and Frankfurt, enabling teams to check the appropriate deployment path for their recordings.",
+      "whyItMatters": "Operations and sales teams have another transcription option to evaluate for meeting notes and call analysis.",
+      "suggestedAction": "Verify workspace region and language support, confirm recording-handling requirements, and compare speaker labels and timestamps on approved sample audio.",
+      "tags": [
+        "business-productivity",
+        "microsoft-and-cloud",
+        "models-and-pricing"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api",
+        "publisher": "Alibaba Cloud",
+        "publishedDate": null,
+        "eventDate": "2026-12-30",
+        "retrievedAt": "2026-12-31T06:04:31.681Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+          "publisher": "Alibaba Cloud",
+          "publishedDate": null,
+          "eventDate": "2026-12-30",
+          "retrievedAt": "2026-12-31T06:04:31.681Z"
         }
       ],
       "supersedesEventKey": null
