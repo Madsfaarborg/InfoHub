@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "revision": "2026-12-31T06-05-16-643Z-7c2929d3",
-  "generatedAt": "2026-12-31T06:05:16.646Z",
+  "revision": "2027-01-01T06-01-43-426Z-b4a366a0",
+  "generatedAt": "2027-01-01T06:01:43.432Z",
   "models": [
     {
       "observations": [
@@ -6557,6 +6557,38 @@
           "publishedDate": null,
           "eventDate": "2026-12-30",
           "retrievedAt": "2026-12-31T06:04:31.681Z"
+        }
+      ],
+      "supersedesEventKey": null
+    },
+    {
+      "eventKey": "riverai.river-1-base.open-weight-release.2026-12-31",
+      "title": "River AI releases River-1-Base weights for post-training and research",
+      "summary": "River AI released River-1-Base weights on December 31: a 2.66-trillion-parameter mixture-of-experts model with 52.8B active parameters per token and a native 1M-token context. Its model card explicitly identifies a pretrained base checkpoint, not an instruction-tuned chat model. The release uses the River Open Model License, including a River naming requirement for distributed derivatives.",
+      "whyItMatters": "Teams investigating domain-specific post-training have a new foundation model to assess, with substantial deployment and adaptation work ahead of end-user use.",
+      "suggestedAction": "Review the license and full-model serving requirements, then assess a bounded post-training use case before allocating infrastructure or adding it to task recommendations.",
+      "tags": [
+        "local-ai",
+        "models-and-pricing",
+        "coding-tools"
+      ],
+      "urgency": "routine",
+      "confidence": "confirmed",
+      "recommendationImpact": "review",
+      "primarySource": {
+        "url": "https://river.ai/river-1-base",
+        "publisher": "River AI",
+        "publishedDate": "2026-12-31",
+        "eventDate": "2026-12-31",
+        "retrievedAt": "2027-01-01T06:00:59.151Z"
+      },
+      "additionalSources": [
+        {
+          "url": "https://huggingface.co/riverai-org/River-1-Base",
+          "publisher": "River AI",
+          "publishedDate": null,
+          "eventDate": "2026-12-31",
+          "retrievedAt": "2027-01-01T06:00:59.151Z"
         }
       ],
       "supersedesEventKey": null
